@@ -1,0 +1,191 @@
+{
+  "built": "2026-12-31T04:19:01.338Z",
+  "checks": [
+    {
+      "test": "Title manual holds backward keyboard focus",
+      "ok": true,
+      "detail": [
+        "manual",
+        "close",
+        true
+      ]
+    },
+    {
+      "test": "All models, controls, extreme drag and wheel",
+      "ok": true,
+      "detail": {
+        "pitch": 1.39,
+        "angle": 2.7031848,
+        "magnify": 1.92,
+        "cabinetIndex": 0,
+        "spin": false,
+        "gl": 0
+      }
+    },
+    {
+      "test": "Pause holds backward keyboard focus",
+      "ok": true,
+      "detail": [
+        "pause",
+        "close",
+        true
+      ]
+    },
+    {
+      "test": "Cancel targeting without opening pause",
+      "ok": true
+    },
+    {
+      "test": "Pause freezes movement amid repeated inputs",
+      "ok": true,
+      "detail": [
+        true,
+        "pause",
+        1.058,
+        false
+      ]
+    },
+    {
+      "test": "Only one movement committed",
+      "ok": true
+    },
+    {
+      "test": "End turn spam schedules one turn and pauses",
+      "ok": true
+    },
+    {
+      "test": "Exact turn outcome",
+      "ok": true
+    },
+    {
+      "test": "Menu interruption retains last completed turn",
+      "ok": true
+    },
+    {
+      "test": "Reload matches earned save",
+      "ok": true
+    },
+    {
+      "test": "New campaign cancellation preserves state",
+      "ok": true
+    },
+    {
+      "test": "Manual controls tab closes",
+      "ok": true
+    },
+    {
+      "test": "Camera bounds, picks and GL status across viewports",
+      "ok": true,
+      "detail": {
+        "drag": 12,
+        "wheel": 387,
+        "key": 336,
+        "click": 357,
+        "resize": 6,
+        "invariants": 1080,
+        "picks": 56,
+        "pickMismatch": 0,
+        "glErrors": 0,
+        "bad": []
+      }
+    },
+    {
+      "test": "No sampled reachable targets under UI after camera reset",
+      "ok": true
+    },
+    {
+      "test": "Camera inputs and selections never alter campaign state",
+      "ok": true
+    },
+    {
+      "test": "Stochastic board clicks preserve unit constraints and autosave",
+      "ok": true,
+      "detail": {
+        "clusters": 24,
+        "unique": true,
+        "healthy": true,
+        "turn": 2,
+        "stage": 0,
+        "gl": 0,
+        "saved": true,
+        "context": true,
+        "marches": 5,
+        "shots": 0
+      }
+    },
+    {
+      "test": "No browser exceptions",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "seed": 17301,
+  "counts": {
+    "drag": 12,
+    "wheel": 387,
+    "key": 336,
+    "click": 357,
+    "resize": 6,
+    "invariants": 1080,
+    "picks": 56,
+    "pickMismatch": 0,
+    "glErrors": 0
+  },
+  "observations": [
+    {
+      "width": 1400,
+      "height": 875,
+      "cells": 3,
+      "pickMismatch": 0,
+      "hidden": [],
+      "ratio": 1.6,
+      "gl": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cells": 14,
+      "pickMismatch": 0,
+      "hidden": [],
+      "ratio": 0.46208530805687204,
+      "gl": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "cells": 8,
+      "pickMismatch": 0,
+      "hidden": [],
+      "ratio": 2.164102564102564,
+      "gl": 0
+    },
+    {
+      "width": 640,
+      "height": 640,
+      "cells": 14,
+      "pickMismatch": 0,
+      "hidden": [],
+      "ratio": 1,
+      "gl": 0
+    },
+    {
+      "width": 320,
+      "height": 500,
+      "cells": 3,
+      "pickMismatch": 0,
+      "hidden": [],
+      "ratio": 0.64,
+      "gl": 0
+    },
+    {
+      "width": 900,
+      "height": 700,
+      "cells": 14,
+      "pickMismatch": 0,
+      "hidden": [],
+      "ratio": 1.2857142857142858,
+      "gl": 0
+    }
+  ]
+}

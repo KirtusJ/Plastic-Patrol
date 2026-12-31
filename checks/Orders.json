@@ -1,0 +1,194 @@
+[
+ {
+  "name": "march",
+  "threshold": 3,
+  "request": "535030310300000083ff0419c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030310300000083ff0419c0f7d8c3"
+ },
+ {
+  "name": "march",
+  "threshold": 4,
+  "request": "535030310400000083ff0419c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "040000000001"
+ },
+ {
+  "name": "scout",
+  "threshold": 4,
+  "request": "535030310400000083ff0519c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030310400000083ff0519c0f7d8c3"
+ },
+ {
+  "name": "scout",
+  "threshold": 5,
+  "request": "535030310500000083ff0519c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "050000000001"
+ },
+ {
+  "name": "rifle",
+  "threshold": 20,
+  "request": "535030311400000083ff1519c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030311400000083ff1519c0f7d8c3"
+ },
+ {
+  "name": "rifle",
+  "threshold": 21,
+  "request": "535030311500000083ff1519c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "150000000001"
+ },
+ {
+  "name": "marksman",
+  "threshold": 32,
+  "request": "535030312000000083ff2119c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030312000000083ff2119c0f7d8c3"
+ },
+ {
+  "name": "marksman",
+  "threshold": 33,
+  "request": "535030312100000083ff2119c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "210000000001"
+ },
+ {
+  "name": "bazooka",
+  "threshold": 26,
+  "request": "535030311a00000083ff1b19c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030311a00000083ff1b19c0f7d8c3"
+ },
+ {
+  "name": "bazooka",
+  "threshold": 27,
+  "request": "535030311b00000083ff1b19c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "1b0000000001"
+ },
+ {
+  "name": "radio",
+  "threshold": 16,
+  "request": "535030311000000083ff1119c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030311000000083ff1119c0f7d8c3"
+ },
+ {
+  "name": "radio",
+  "threshold": 17,
+  "request": "535030311100000083ff1119c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "110000000001"
+ },
+ {
+  "name": "enemy",
+  "threshold": 13,
+  "request": "535030310d00000083ff0e19c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030310d00000083ff0e19c0f7d8c3"
+ },
+ {
+  "name": "enemy",
+  "threshold": 14,
+  "request": "535030310e00000083ff0e19c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "0e0000000001"
+ },
+ {
+  "name": "tank",
+  "threshold": 25,
+  "request": "535030311900000083ff1a19c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030311900000083ff1a19c0f7d8c3"
+ },
+ {
+  "name": "tank",
+  "threshold": 26,
+  "request": "535030311a00000083ff1a19c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "1a0000000001"
+ },
+ {
+  "name": "blast",
+  "threshold": 2,
+  "request": "535030310200000083ff0319c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030310200000083ff0319c0f7d8c3"
+ },
+ {
+  "name": "blast",
+  "threshold": 3,
+  "request": "535030310300000083ff0319c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "030000000001"
+ },
+ {
+  "name": "close",
+  "threshold": 1,
+  "request": "535030310100000083ff0219c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030310100000083ff0219c0f7d8c3"
+ },
+ {
+  "name": "close",
+  "threshold": 2,
+  "request": "535030310200000083ff0219c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "020000000001"
+ },
+ {
+  "name": "ap",
+  "threshold": 2,
+  "request": "535030310200000083ff0319c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030310200000083ff0319c0f7d8c3"
+ },
+ {
+  "name": "ap",
+  "threshold": 3,
+  "request": "535030310300000083ff0319c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "030000000001"
+ },
+ {
+  "name": "siege",
+  "threshold": 65,
+  "request": "535030314100000083ff4219c0f7d8c3",
+  "emperor": 0,
+  "splendida": 0,
+  "reply": "535030314100000083ff4219c0f7d8c3"
+ },
+ {
+  "name": "siege",
+  "threshold": 66,
+  "request": "535030314200000083ff4219c0f7d8c3",
+  "emperor": 1,
+  "splendida": 1,
+  "reply": "420000000001"
+ }
+]

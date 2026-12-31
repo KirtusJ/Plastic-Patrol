@@ -1,0 +1,56 @@
+# eaec689a313abdd85ad1decae3c7cc31599bc2f3fdd62844782ca96cf9202a4a
+# Humboldt order dispatcher. A frame is exactly eight bytes.
+# 0 clearance: AP, fired, target valid, in range, clear, lob, reserved.
+# 1 modifiers: armor, rocket, height bucket A/B, cover, distance, special ID.
+# 2 enemy movement: nearest, steps, target, cover.
+# 3 objective: stage, at radio, bridge set, armor alive, at HQ, holds, survivors.
+# 4 orders: AP, fired, ready, radio, hurt, order kind, living.
+# 5 heavy: living, telegraph active, loaded, sight, turn parity, on book, reserved.
+fn main(p) {
+    op = p[0]
+    if op == 0 {
+        return (p[1] == 0) | (p[2] << 1) | ((p[3] == 0) << 2) | ((p[4] == 0) << 3) | ((p[5] == 0) << 4) | (p[6] << 5)
+    }
+    if op == 1 {
+        flags = p[1] | (p[2] << 1)
+        if p[3] > p[4] + 38 { flags += 4 }
+        if p[5] and p[6] > 1 { flags += 8 }
+        if p[7] == 1 { return flags + 1024 }
+        if p[7] == 2 { return flags + 1536 }
+        if p[7] == 3 {
+            if p[1] { return flags + 2304 }
+            return flags + 1280
+        }
+        return flags
+    }
+    if op == 2 {
+        return p[1] * 1000 + p[2] * 44 - p[3] * 9000 - p[4] * 650
+    }
+    if op == 3 {
+        if p[7] == 0 { return 6 }
+        a = p[1]
+        if a == 0 and p[2] { return 1 }
+        if a == 1 and p[3] { return 2 }
+        if a == 2 and p[4] == 0 { return 3 }
+        if a == 3 and p[5] { return 4 }
+        if a == 4 and p[6] >= 2 { return 5 }
+        return a
+    }
+    if op == 4 {
+        if p[1] == 0 or p[1] > 2 or p[7] == 0 { return 0 }
+        if p[6] == 0 { return 1 }
+        if p[2] { return 0 }
+        if p[6] == 1 { return 1 }
+        if p[3] == 0 { return 0 }
+        if p[6] == 2 { return p[4] == 0 }
+        if p[6] == 3 { return p[4] and p[5] }
+        return 0
+    }
+    if op == 5 {
+        if p[1] == 0 { return 0 }
+        if p[2] { return 3 }
+        if p[3] and p[4] { return 2 }
+        return 1
+    }
+    return -1
+}

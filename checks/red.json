@@ -1,0 +1,659 @@
+{
+ "before": {
+  "version": 3,
+  "turn": 8,
+  "stage": 3,
+  "next": 11,
+  "units": [
+   {
+    "id": 0,
+    "kind": "captain",
+    "i": 6,
+    "j": 1,
+    "side": 0,
+    "hp": 12,
+    "max": 12,
+    "ap": 0,
+    "fired": false,
+    "ready": 4,
+    "awake": true,
+    "angle": 1.5707963267948966
+   },
+   {
+    "id": 1,
+    "kind": "rifle",
+    "i": 8,
+    "j": 3,
+    "side": 0,
+    "hp": 10,
+    "max": 10,
+    "ap": 0,
+    "fired": true,
+    "ready": 11,
+    "awake": true,
+    "angle": 0.7853981633974483
+   },
+   {
+    "id": 2,
+    "kind": "radio",
+    "i": 8,
+    "j": 3,
+    "side": 0,
+    "hp": 0,
+    "max": 10,
+    "ap": 1,
+    "fired": true,
+    "ready": 9,
+    "awake": true,
+    "angle": 0.7853981633974483
+   },
+   {
+    "id": 3,
+    "kind": "sentry",
+    "i": 2,
+    "j": 2,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 4,
+    "kind": "tan",
+    "i": 4,
+    "j": 1,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 5,
+    "kind": "tan",
+    "i": 4,
+    "j": 4,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 6,
+    "kind": "tan",
+    "i": 7,
+    "j": 2,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 7,
+    "kind": "heavy",
+    "i": 9,
+    "j": 3,
+    "side": 1,
+    "hp": 0,
+    "max": 7,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   },
+   {
+    "id": 8,
+    "kind": "sentry",
+    "i": 9,
+    "j": 0,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 9,
+    "kind": "rocket",
+    "i": 9,
+    "j": 3,
+    "side": 0,
+    "hp": 0,
+    "max": 10,
+    "ap": 0,
+    "fired": true,
+    "ready": 7,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 10,
+    "kind": "tank",
+    "i": 9,
+    "j": 4,
+    "side": 1,
+    "hp": 0,
+    "max": 17,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 3.141592653589793,
+    "deployed": 2,
+    "turret": -2.356194490192345
+   }
+  ],
+  "kits": [
+   [
+    0,
+    1
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    2
+   ]
+  ],
+  "flags": 199,
+  "hold": 0,
+  "end": null,
+  "kills": 7,
+  "shots": 15,
+  "marches": 42,
+  "hard": false
+ },
+ "ready": {
+  "version": 3,
+  "turn": 9,
+  "stage": 3,
+  "next": 12,
+  "units": [
+   {
+    "id": 0,
+    "kind": "captain",
+    "i": 6,
+    "j": 1,
+    "side": 0,
+    "hp": 12,
+    "max": 12,
+    "ap": 2,
+    "fired": false,
+    "ready": 4,
+    "awake": true,
+    "angle": 1.5707963267948966
+   },
+   {
+    "id": 1,
+    "kind": "rifle",
+    "i": 8,
+    "j": 3,
+    "side": 0,
+    "hp": 10,
+    "max": 10,
+    "ap": 2,
+    "fired": false,
+    "ready": 11,
+    "awake": true,
+    "angle": 0.7853981633974483
+   },
+   {
+    "id": 2,
+    "kind": "radio",
+    "i": 8,
+    "j": 3,
+    "side": 0,
+    "hp": 0,
+    "max": 10,
+    "ap": 1,
+    "fired": true,
+    "ready": 9,
+    "awake": true,
+    "angle": 0.7853981633974483
+   },
+   {
+    "id": 3,
+    "kind": "sentry",
+    "i": 2,
+    "j": 2,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 4,
+    "kind": "tan",
+    "i": 4,
+    "j": 1,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 5,
+    "kind": "tan",
+    "i": 4,
+    "j": 4,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 6,
+    "kind": "tan",
+    "i": 7,
+    "j": 2,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 7,
+    "kind": "heavy",
+    "i": 9,
+    "j": 3,
+    "side": 1,
+    "hp": 0,
+    "max": 7,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   },
+   {
+    "id": 8,
+    "kind": "sentry",
+    "i": 9,
+    "j": 0,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 9,
+    "kind": "rocket",
+    "i": 9,
+    "j": 3,
+    "side": 0,
+    "hp": 0,
+    "max": 10,
+    "ap": 0,
+    "fired": true,
+    "ready": 7,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 10,
+    "kind": "tank",
+    "i": 9,
+    "j": 4,
+    "side": 1,
+    "hp": 0,
+    "max": 17,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 3.141592653589793,
+    "deployed": 2,
+    "turret": -2.356194490192345
+   },
+   {
+    "id": 11,
+    "kind": "rook",
+    "i": 9,
+    "j": 6,
+    "side": 1,
+    "hp": 13,
+    "max": 13,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -2.601173153319209,
+    "lock": {
+     "i": 6,
+     "j": 1,
+     "power": 8,
+     "glance": true
+    }
+   }
+  ],
+  "kits": [
+   [
+    0,
+    1
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    2
+   ]
+  ],
+  "flags": 199,
+  "hold": 0,
+  "end": null,
+  "kills": 7,
+  "shots": 15,
+  "marches": 42,
+  "hard": false
+ },
+ "hit": {
+  "version": 3,
+  "turn": 10,
+  "stage": 3,
+  "next": 12,
+  "units": [
+   {
+    "id": 0,
+    "kind": "captain",
+    "i": 6,
+    "j": 1,
+    "side": 0,
+    "hp": 4,
+    "max": 12,
+    "ap": 2,
+    "fired": false,
+    "ready": 4,
+    "awake": true,
+    "angle": 1.5707963267948966
+   },
+   {
+    "id": 1,
+    "kind": "rifle",
+    "i": 8,
+    "j": 3,
+    "side": 0,
+    "hp": 10,
+    "max": 10,
+    "ap": 2,
+    "fired": false,
+    "ready": 11,
+    "awake": true,
+    "angle": 0.7853981633974483
+   },
+   {
+    "id": 2,
+    "kind": "radio",
+    "i": 8,
+    "j": 3,
+    "side": 0,
+    "hp": 0,
+    "max": 10,
+    "ap": 1,
+    "fired": true,
+    "ready": 9,
+    "awake": true,
+    "angle": 0.7853981633974483
+   },
+   {
+    "id": 3,
+    "kind": "sentry",
+    "i": 2,
+    "j": 2,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 4,
+    "kind": "tan",
+    "i": 4,
+    "j": 1,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 5,
+    "kind": "tan",
+    "i": 4,
+    "j": 4,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 6,
+    "kind": "tan",
+    "i": 7,
+    "j": 2,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 7,
+    "kind": "heavy",
+    "i": 9,
+    "j": 3,
+    "side": 1,
+    "hp": 0,
+    "max": 7,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   },
+   {
+    "id": 8,
+    "kind": "sentry",
+    "i": 9,
+    "j": 0,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 9,
+    "kind": "rocket",
+    "i": 9,
+    "j": 3,
+    "side": 0,
+    "hp": 0,
+    "max": 10,
+    "ap": 0,
+    "fired": true,
+    "ready": 7,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 10,
+    "kind": "tank",
+    "i": 9,
+    "j": 4,
+    "side": 1,
+    "hp": 0,
+    "max": 17,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 3.141592653589793,
+    "deployed": 2,
+    "turret": -2.356194490192345
+   },
+   {
+    "id": 11,
+    "kind": "rook",
+    "i": 9,
+    "j": 6,
+    "side": 1,
+    "hp": 13,
+    "max": 13,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -2.601173153319209
+   }
+  ],
+  "kits": [
+   [
+    0,
+    1
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    2
+   ]
+  ],
+  "flags": 199,
+  "hold": 0,
+  "end": null,
+  "kills": 7,
+  "shots": 15,
+  "marches": 42,
+  "hard": false,
+  "salvos": 1
+ },
+ "sizes": [
+  {
+   "width": 1366,
+   "conflicts": [],
+   "obstructed": []
+  },
+  {
+   "width": 1024,
+   "conflicts": [],
+   "obstructed": []
+  },
+  {
+   "width": 820,
+   "conflicts": [],
+   "obstructed": []
+  },
+  {
+   "width": 390,
+   "conflicts": [],
+   "obstructed": []
+  },
+  {
+   "width": 1440,
+   "conflicts": [],
+   "obstructed": []
+  }
+ ],
+ "data": {
+  "siege": {
+   "id": 11,
+   "kind": "rook",
+   "i": 9,
+   "j": 6,
+   "side": 1,
+   "hp": 13,
+   "max": 13,
+   "ap": 2,
+   "fired": false,
+   "ready": 0,
+   "awake": true,
+   "angle": -2.601173153319209,
+   "lock": {
+    "i": 6,
+    "j": 1,
+    "power": 8,
+    "glance": true
+   }
+  },
+  "squad": [
+   [
+    "captain",
+    6,
+    1,
+    12,
+    8
+   ],
+   [
+    "rifle",
+    8,
+    3,
+    10,
+    0
+   ]
+  ]
+ },
+ "errors": [],
+ "figures": 44
+}

@@ -1,0 +1,762 @@
+{
+ "receipt": {
+  "stage": 5,
+  "turn": 10,
+  "end": "victory",
+  "dialog": "victory",
+  "gl": 0,
+  "music": 26.881882,
+  "depth": 2048,
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009B41) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+ },
+ "err": [],
+ "trace": [
+  {
+   "command": {
+    "id": 0,
+    "type": "fire",
+    "target": 3,
+    "special": true
+   },
+   "stage": 0,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 5,
+    "special": true
+   },
+   "stage": 0,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 3,
+    "j": 2,
+    "id": 2
+   },
+   "stage": 0,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 3,
+    "j": 0,
+    "id": 2
+   },
+   "stage": 1,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 9,
+    "type": "fire",
+    "target": 4,
+    "special": true
+   },
+   "stage": 1,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 3,
+    "j": 5,
+    "id": 1
+   },
+   "stage": 1,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 2,
+    "j": 4,
+    "id": 0
+   },
+   "stage": 1,
+   "turn": 1,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 1,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 9,
+    "type": "fire",
+    "target": 6,
+    "special": false
+   },
+   "stage": 1,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 6,
+    "j": 5,
+    "id": 1
+   },
+   "stage": 2,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 10,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 6,
+    "j": 1,
+    "id": 2
+   },
+   "stage": 2,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 2,
+    "type": "fire",
+    "target": 7,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 4,
+    "j": 3,
+    "id": 0
+   },
+   "stage": 2,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 5,
+    "j": 1,
+    "id": 9
+   },
+   "stage": 2,
+   "turn": 2,
+   "hp": [
+    12,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    4,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "aid",
+    "id": 2
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 10,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "command": {
+    "id": 9,
+    "type": "fire",
+    "target": 7,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 8,
+    "j": 3,
+    "id": 2
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 7,
+    "j": 3,
+    "id": 1
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 8,
+    "j": 1,
+    "id": 9
+   },
+   "stage": 2,
+   "turn": 3,
+   "hp": [
+    12,
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 2,
+   "turn": 4,
+   "hp": [
+    12,
+    10,
+    5,
+    6
+   ]
+  },
+  {
+   "command": {
+    "id": 9,
+    "type": "fire",
+    "target": 10,
+    "special": true
+   },
+   "stage": 2,
+   "turn": 4,
+   "hp": [
+    12,
+    10,
+    5,
+    6
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 7,
+    "special": true
+   },
+   "stage": 2,
+   "turn": 4,
+   "hp": [
+    12,
+    10,
+    5,
+    6
+   ]
+  },
+  {
+   "command": {
+    "id": 2,
+    "type": "fire",
+    "target": 8,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 4,
+   "hp": [
+    12,
+    10,
+    5,
+    6
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 9,
+    "j": 3,
+    "id": 9
+   },
+   "stage": 2,
+   "turn": 4,
+   "hp": [
+    12,
+    10,
+    5,
+    6
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 2,
+   "turn": 5,
+   "hp": [
+    12,
+    10,
+    5,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 8,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 5,
+   "hp": [
+    12,
+    10,
+    5,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 2,
+    "type": "fire",
+    "target": 8,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 5,
+   "hp": [
+    12,
+    10,
+    5,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 2,
+   "turn": 6,
+   "hp": [
+    12,
+    10,
+    2,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "aid",
+    "id": 2
+   },
+   "stage": 2,
+   "turn": 6,
+   "hp": [
+    12,
+    10,
+    6,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 2,
+   "turn": 7,
+   "hp": [
+    12,
+    10,
+    3,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 2,
+    "type": "fire",
+    "target": 10,
+    "special": false
+   },
+   "stage": 2,
+   "turn": 7,
+   "hp": [
+    12,
+    10,
+    3,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 2,
+   "turn": 8,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 8,
+    "j": 3,
+    "id": 1
+   },
+   "stage": 2,
+   "turn": 8,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 10,
+    "special": true
+   },
+   "stage": 3,
+   "turn": 8,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 3,
+    "j": 1,
+    "id": 0
+   },
+   "stage": 3,
+   "turn": 8,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 6,
+    "j": 1,
+    "id": 0
+   },
+   "stage": 3,
+   "turn": 8,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 3,
+   "turn": 9,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 8,
+    "j": 0,
+    "id": 0
+   },
+   "stage": 3,
+   "turn": 9,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 10,
+    "j": 0,
+    "id": 0
+   },
+   "stage": 4,
+   "turn": 9,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 13,
+    "special": false
+   },
+   "stage": 4,
+   "turn": 9,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 8,
+    "j": 1,
+    "id": 1
+   },
+   "stage": 4,
+   "turn": 9,
+   "hp": [
+    12,
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 4,
+   "turn": 10,
+   "hp": [
+    12,
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 0,
+    "type": "fire",
+    "target": 13,
+    "special": true
+   },
+   "stage": 4,
+   "turn": 10,
+   "hp": [
+    12,
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "id": 1,
+    "type": "fire",
+    "target": 12,
+    "special": false
+   },
+   "stage": 4,
+   "turn": 10,
+   "hp": [
+    12,
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "move",
+    "i": 8,
+    "j": 0,
+    "id": 0
+   },
+   "stage": 4,
+   "turn": 10,
+   "hp": [
+    12,
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "command": {
+    "type": "end"
+   },
+   "stage": 5,
+   "turn": 10,
+   "hp": [
+    12,
+    3,
+    0,
+    0
+   ]
+  }
+ ]
+}

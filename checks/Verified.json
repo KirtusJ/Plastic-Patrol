@@ -1,0 +1,9 @@
+{
+ "driver": "sqlite",
+ "generation": 22,
+ "locks": 8,
+ "ok": true,
+ "records": 19,
+ "revisions": 155,
+ "sha256": "640137abe4d8c4e4eeb31c799de6a7de36ebd745ba9e074e2f9b60394ff484a4"
+}

@@ -1,0 +1,50 @@
+{
+ "format": "lattice/v1",
+ "generation": 22,
+ "locks": [
+  {
+   "created": "2026-12-31T01:33:46.204Z",
+   "name": "Plan",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T01:34:53.065Z",
+   "name": "Casting",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T01:58:19.049Z",
+   "name": "Playtest",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T02:09:19.141Z",
+   "name": "Dispatch",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T03:08:48.189Z",
+   "name": "Siege",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T03:19:55.665Z",
+   "name": "Redline",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T04:01:25.852Z",
+   "name": "Native",
+   "records": 19
+  },
+  {
+   "created": "2026-12-31T04:28:28.898Z",
+   "name": "NightMail",
+   "records": 19
+  }
+ ],
+ "name": "Plastic Patrol",
+ "records": 19,
+ "revisions": 155,
+ "snapshot": "640137abe4d8c4e4eeb31c799de6a7de36ebd745ba9e074e2f9b60394ff484a4"
+}

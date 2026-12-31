@@ -1,0 +1,167 @@
+{
+ "logs": [
+  {
+   "id": "opening",
+   "meanAbsoluteRGB": 0,
+   "fractionOver32": 0,
+   "max": 0,
+   "before": {
+    "uploads": 2861961,
+    "draws": 72,
+    "triangles": 146847,
+    "culled": 0
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 72,
+    "triangles": 146847,
+    "culled": 0
+   }
+  },
+  {
+   "id": "board",
+   "meanAbsoluteRGB": 0.04523662551440329,
+   "fractionOver32": 0,
+   "max": 16,
+   "before": {
+    "uploads": 2861961,
+    "draws": 408,
+    "triangles": 407860,
+    "culled": 0
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 408,
+    "triangles": 407860,
+    "culled": 0
+   }
+  },
+  {
+   "id": "nearest",
+   "meanAbsoluteRGB": 0,
+   "fractionOver32": 0,
+   "max": 0,
+   "before": {
+    "uploads": 2861961,
+    "draws": 268,
+    "triangles": 344677,
+    "culled": 77
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 268,
+    "triangles": 344677,
+    "culled": 77
+   }
+  },
+  {
+   "id": "paper",
+   "meanAbsoluteRGB": 0.036209490740740743,
+   "fractionOver32": 0,
+   "max": 12,
+   "before": {
+    "uploads": 2861961,
+    "draws": 251,
+    "triangles": 330303,
+    "culled": 81
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 251,
+    "triangles": 330303,
+    "culled": 81
+   }
+  },
+  {
+   "id": "atlas",
+   "meanAbsoluteRGB": 0.01018968621399177,
+   "fractionOver32": 0,
+   "max": 9,
+   "before": {
+    "uploads": 2861961,
+    "draws": 242,
+    "triangles": 333811,
+    "culled": 87
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 242,
+    "triangles": 333811,
+    "culled": 87
+   }
+  },
+  {
+   "id": "side",
+   "meanAbsoluteRGB": 0.04171553497942387,
+   "fractionOver32": 0,
+   "max": 14,
+   "before": {
+    "uploads": 2861961,
+    "draws": 403,
+    "triangles": 566940,
+    "culled": 3
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 403,
+    "triangles": 566940,
+    "culled": 3
+   }
+  },
+  {
+   "id": "angle",
+   "meanAbsoluteRGB": 0.02163644547325103,
+   "fractionOver32": 0,
+   "max": 16,
+   "before": {
+    "uploads": 2861961,
+    "draws": 408,
+    "triangles": 407860,
+    "culled": 0
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 408,
+    "triangles": 407860,
+    "culled": 0
+   }
+  },
+  {
+   "id": "late",
+   "meanAbsoluteRGB": 0.0572582304526749,
+   "fractionOver32": 0,
+   "max": 15,
+   "before": {
+    "uploads": 2861961,
+    "draws": 402,
+    "triangles": 317450,
+    "culled": 18
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 402,
+    "triangles": 317450,
+    "culled": 18
+   }
+  },
+  {
+   "id": "cabinet",
+   "meanAbsoluteRGB": 0,
+   "fractionOver32": 0,
+   "max": 0,
+   "before": {
+    "uploads": 2861961,
+    "draws": 82,
+    "triangles": 164478,
+    "culled": 0
+   },
+   "after": {
+    "uploads": 2861961,
+    "draws": 82,
+    "triangles": 164478,
+    "culled": 0
+   }
+  }
+ ],
+ "errors": []
+}

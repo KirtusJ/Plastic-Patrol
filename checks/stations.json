@@ -1,0 +1,46 @@
+{
+ "scenarios": [
+  {
+   "stage": 0,
+   "side": 0,
+   "stop": 7,
+   "latched": true
+  },
+  {
+   "stage": 0,
+   "side": 1,
+   "stop": 7,
+   "latched": true
+  },
+  {
+   "stage": 1,
+   "side": 0,
+   "stop": 12,
+   "latched": true
+  },
+  {
+   "stage": 1,
+   "side": 1,
+   "stop": 12,
+   "latched": true
+  },
+  {
+   "stage": 3,
+   "side": 0,
+   "stop": 17,
+   "latched": true
+  },
+  {
+   "stage": 3,
+   "side": 1,
+   "stop": 17,
+   "latched": true
+  }
+ ],
+ "trainBlocks": true,
+ "sightReset": true,
+ "victoryLockRemoved": true,
+ "locks": 3,
+ "turns": 7,
+ "delivered": 1
+}

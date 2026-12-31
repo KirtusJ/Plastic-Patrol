@@ -1,0 +1,62 @@
+{
+ "frames": 340,
+ "hz": 22,
+ "log": [
+  {
+   "label": "Patrol",
+   "first": 0,
+   "frames": 30
+  },
+  {
+   "label": "Table",
+   "first": 30,
+   "frames": 24
+  },
+  {
+   "label": "Grenade",
+   "first": 54,
+   "frames": 21
+  },
+  {
+   "label": "March",
+   "first": 75,
+   "frames": 24
+  },
+  {
+   "label": "Armor",
+   "first": 99,
+   "frames": 26
+  },
+  {
+   "label": "Drop",
+   "first": 125,
+   "frames": 36
+  },
+  {
+   "label": "Warning",
+   "first": 161,
+   "frames": 31
+  },
+  {
+   "label": "Evade",
+   "first": 192,
+   "frames": 23
+  },
+  {
+   "label": "Incoming",
+   "first": 215,
+   "frames": 47
+  },
+  {
+   "label": "Big Red",
+   "first": 262,
+   "frames": 50
+  },
+  {
+   "label": "Tape Creek",
+   "first": 312,
+   "frames": 28
+  }
+ ],
+ "errors": []
+}

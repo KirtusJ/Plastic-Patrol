@@ -1,0 +1,21 @@
+# Preserve the exact bytes of bundled builds, historical comparisons and test fixtures.
+* -text
+*.wasm binary
+*.p64 binary
+*.hg binary
+*.sqlite binary
+*.blend binary
+*.mp3 binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.hb binary
+*.canary binary
+*.ec01 binary
+outputs/** linguist-generated=true
+art/** linguist-generated=true
+checks/reference/** linguist-generated=true
+checks/**/*.json linguist-generated=true
+checks/*.json linguist-generated=true
+src/upstream/** linguist-vendored=true
+src/backend/bridge.wat linguist-generated=true

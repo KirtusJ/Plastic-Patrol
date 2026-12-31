@@ -1,0 +1,1575 @@
+{
+ "tag": "nativeTrace",
+ "events": 382077,
+ "aligned": true,
+ "scope": "Measured portion only",
+ "note": "Complete spans from tracked Chrome threads. Only selected names include events faster than 0.5 ms. Nested spans overlap. A duration includes descheduling.",
+ "table": [
+  {
+   "name": "CrGpuMain / Scheduler::RunTask",
+   "events": 5935,
+   "p95": 7.798,
+   "max": 53.208,
+   "over16": 20
+  },
+  {
+   "name": "CrGpuMain / GpuChannel::ExecuteDeferredRequest",
+   "events": 2890,
+   "p95": 3.55,
+   "max": 53.195,
+   "over16": 13
+  },
+  {
+   "name": "CrGpuMain / RendererRasterWorker",
+   "events": 34,
+   "p95": 21.58,
+   "max": 53.174,
+   "over16": 12
+  },
+  {
+   "name": "CrGpuMain / CommandBuffer::Flush",
+   "events": 2588,
+   "p95": 3.499,
+   "max": 53.17,
+   "over16": 12
+  },
+  {
+   "name": "CrGpuMain / CommandBufferStub::OnAsyncFlush",
+   "events": 2571,
+   "p95": 3.495,
+   "max": 53.166,
+   "over16": 12
+  },
+  {
+   "name": "CrGpuMain / CommandBufferService:PutChanged",
+   "events": 2449,
+   "p95": 3.486,
+   "max": 53.151,
+   "over16": 12
+  },
+  {
+   "name": "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers",
+   "events": 1494,
+   "p95": 1.061,
+   "max": 33.143,
+   "over16": 5
+  },
+  {
+   "name": "CrGpuMain / Graphics.Pipeline",
+   "events": 361,
+   "p95": 10.126,
+   "max": 32.839,
+   "over16": 5
+  },
+  {
+   "name": "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()",
+   "events": 156,
+   "p95": 13.996,
+   "max": 32.759,
+   "over16": 5
+  },
+  {
+   "name": "CrGpuMain / DXGISwapChainImageBacking::Present",
+   "events": 124,
+   "p95": 15.508,
+   "max": 32.62,
+   "over16": 5
+  },
+  {
+   "name": "CrRendererMain / FireAnimationFrame",
+   "events": 2990,
+   "p95": 4.046,
+   "max": 26.273,
+   "over16": 7
+  },
+  {
+   "name": "CrRendererMain / v8.callFunction",
+   "events": 1979,
+   "p95": 5.083,
+   "max": 26.122,
+   "over16": 7
+  },
+  {
+   "name": "CrRendererMain / FunctionCall",
+   "events": 1865,
+   "p95": 5.02,
+   "max": 26.09,
+   "over16": 7
+  },
+  {
+   "name": "CrRendererMain / MajorGC",
+   "events": 4,
+   "p95": 18.393,
+   "max": 18.393,
+   "over16": 1
+  },
+  {
+   "name": "CrRendererMain / V8.GCFinalizeMC",
+   "events": 4,
+   "p95": 18.329,
+   "max": 18.329,
+   "over16": 1
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MARK_COMPACTOR",
+   "events": 4,
+   "p95": 18.222,
+   "max": 18.222,
+   "over16": 1
+  },
+  {
+   "name": "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM",
+   "events": 69,
+   "p95": 11.295,
+   "max": 18.118,
+   "over16": 1
+  },
+  {
+   "name": "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+   "events": 68,
+   "p95": 11.27,
+   "max": 18.074,
+   "over16": 1
+  },
+  {
+   "name": "CrGpuMain / SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass",
+   "events": 1920,
+   "p95": 8.368,
+   "max": 17.718,
+   "over16": 1
+  },
+  {
+   "name": "CrRendererMain / EventDispatch",
+   "events": 61,
+   "p95": 4.469,
+   "max": 17.463,
+   "over16": 1
+  },
+  {
+   "name": "CrGpuMain / SharedImageStub::OnCreateSharedImage",
+   "events": 2,
+   "p95": 17.093,
+   "max": 17.093,
+   "over16": 1
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE",
+   "events": 8,
+   "p95": 16.652,
+   "max": 16.652,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_COPY",
+   "events": 4,
+   "p95": 14.906,
+   "max": 14.906,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_COPY_PARALLEL",
+   "events": 4,
+   "p95": 14.824,
+   "max": 14.824,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / TimerFire",
+   "events": 97,
+   "p95": 3.009,
+   "max": 12.876,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / CommandBufferHelper::Flush",
+   "events": 214,
+   "p95": 5.628,
+   "max": 11.683,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / CommandBufferProxyImpl::Flush",
+   "events": 184,
+   "p95": 5.424,
+   "max": 11.665,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / MinorGC",
+   "events": 1,
+   "p95": 9.022,
+   "max": 9.022,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GCScavenger",
+   "events": 1,
+   "p95": 8.932,
+   "max": 8.932,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / UpdateLayoutTree",
+   "events": 118,
+   "p95": 3.524,
+   "max": 8.468,
+   "over16": 0
+  },
+  {
+   "name": "CrGpuMain / RasterDecoderImpl::DoRasterCHROMIUM",
+   "events": 56,
+   "p95": 5.673,
+   "max": 7.223,
+   "over16": 0
+  },
+  {
+   "name": "CrGpuMain / RasterDecoderImpl::DoRasterCHROMIUM::Deserializing",
+   "events": 56,
+   "p95": 5.657,
+   "max": 7.206,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / Layerize",
+   "events": 561,
+   "p95": 2.162,
+   "max": 6.509,
+   "over16": 0
+  },
+  {
+   "name": "CrGpuMain / WebGL",
+   "events": 2585,
+   "p95": 3.42,
+   "max": 6.102,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / PrePaint",
+   "events": 68,
+   "p95": 3.257,
+   "max": 5.841,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / DisplayScheduler::OnBeginFrameDeadline",
+   "events": 1495,
+   "p95": 3.195,
+   "max": 5.526,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / DisplayScheduler::DrawAndSwap",
+   "events": 1495,
+   "p95": 3.187,
+   "max": 5.52,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / Display::DrawAndSwap",
+   "events": 1495,
+   "p95": 3.182,
+   "max": 5.516,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / Graphics.Pipeline",
+   "events": 1496,
+   "p95": 3.177,
+   "max": 5.51,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / CommandBufferProxyImpl::OrderingBarrier",
+   "events": 3,
+   "p95": 5.48,
+   "max": 5.48,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / DirectRenderer::DrawFrame",
+   "events": 1495,
+   "p95": 2.723,
+   "max": 5.152,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / DirectRenderer::DrawRenderPass",
+   "events": 1382,
+   "p95": 2.53,
+   "max": 4.933,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_TIME_TO_SAFEPOINT",
+   "events": 9,
+   "p95": 4.68,
+   "max": 4.68,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / WidgetBase::DidCommitAndDrawCompositorFrame",
+   "events": 2,
+   "p95": 4.242,
+   "max": 4.242,
+   "over16": 0
+  },
+  {
+   "name": "Compositor / Graphics.Pipeline",
+   "events": 346,
+   "p95": 0.915,
+   "max": 4.049,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / GLES2Implementation::GetBooleanv",
+   "events": 5,
+   "p95": 3.968,
+   "max": 3.968,
+   "over16": 0
+  },
+  {
+   "name": "Compositor / GpuChannelHost::VerifyFlush",
+   "events": 8,
+   "p95": 3.559,
+   "max": 3.559,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GCIncrementalMarking",
+   "events": 53,
+   "p95": 0.95,
+   "max": 3.377,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_INCREMENTAL",
+   "events": 53,
+   "p95": 0.944,
+   "max": 3.367,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING",
+   "events": 53,
+   "p95": 0.443,
+   "max": 3.297,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / auto viz::SkiaRenderer::FlushOutputSurface()::(lambda)::operator()()::(lambda)::operator()(uint32_t) const",
+   "events": 1,
+   "p95": 2.972,
+   "max": 2.972,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / SkiaOutputSurfaceImpl::FlushGpuTasks",
+   "events": 1,
+   "p95": 2.953,
+   "max": 2.953,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER",
+   "events": 1,
+   "p95": 2.612,
+   "max": 2.612,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE",
+   "events": 1,
+   "p95": 2.567,
+   "max": 2.567,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR",
+   "events": 4,
+   "p95": 1.665,
+   "max": 1.665,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED",
+   "events": 5,
+   "p95": 1.598,
+   "max": 1.598,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_JOIN_JOB",
+   "events": 4,
+   "p95": 1.536,
+   "max": 1.536,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK",
+   "events": 4,
+   "p95": 1.269,
+   "max": 1.269,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE",
+   "events": 1,
+   "p95": 1.076,
+   "max": 1.076,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS",
+   "events": 4,
+   "p95": 1.018,
+   "max": 1.018,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL",
+   "events": 4,
+   "p95": 0.988,
+   "max": 0.988,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_WEAK_CLOSURE_EPHEMERON_MARKING",
+   "events": 16,
+   "p95": 0.915,
+   "max": 0.915,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_EMBEDDER_TRACING",
+   "events": 16,
+   "p95": 0.843,
+   "max": 0.843,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_ROOTS",
+   "events": 1,
+   "p95": 0.837,
+   "max": 0.837,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GCIncrementalMarkingStart",
+   "events": 4,
+   "p95": 0.787,
+   "max": 0.787,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_EPILOGUE",
+   "events": 4,
+   "p95": 0.66,
+   "max": 0.66,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY",
+   "events": 1,
+   "p95": 0.441,
+   "max": 0.441,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS",
+   "events": 4,
+   "p95": 0.424,
+   "max": 0.424,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_INCREMENTAL_START",
+   "events": 4,
+   "p95": 0.407,
+   "max": 0.407,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS_SLOTS_MAIN",
+   "events": 4,
+   "p95": 0.391,
+   "max": 0.391,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL",
+   "events": 1,
+   "p95": 0.355,
+   "max": 0.355,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS_PARALLEL",
+   "events": 4,
+   "p95": 0.33,
+   "max": 0.33,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES",
+   "events": 4,
+   "p95": 0.236,
+   "max": 0.236,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_FINALIZE",
+   "events": 1,
+   "p95": 0.198,
+   "max": 0.198,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE",
+   "events": 4,
+   "p95": 0.19,
+   "max": 0.19,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_SWEEP_EXTERNAL_POINTER_TABLE",
+   "events": 3,
+   "p95": 0.187,
+   "max": 0.187,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_PROCESS",
+   "events": 1,
+   "p95": 0.171,
+   "max": 0.171,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_SWEEP",
+   "events": 16,
+   "p95": 0.148,
+   "max": 0.148,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_ROOTS",
+   "events": 12,
+   "p95": 0.146,
+   "max": 0.146,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_EMBEDDER_PROLOGUE",
+   "events": 8,
+   "p95": 0.142,
+   "max": 0.142,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL",
+   "events": 1,
+   "p95": 0.141,
+   "max": 0.141,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_PROLOGUE",
+   "events": 4,
+   "p95": 0.116,
+   "max": 0.116,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / SkiaRenderer::SwapBuffers",
+   "events": 1494,
+   "p95": 0.028,
+   "max": 0.112,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_EPILOGUE_SAFEPOINT",
+   "events": 5,
+   "p95": 0.105,
+   "max": 0.105,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_FINISH",
+   "events": 4,
+   "p95": 0.1,
+   "max": 0.1,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_SWEEP_JS_DISPATCH_TABLE",
+   "events": 1,
+   "p95": 0.086,
+   "max": 0.086,
+   "over16": 0
+  },
+  {
+   "name": "VizCompositorThread / DirectRenderer::DrawFrame ProcessForOverlays",
+   "events": 1495,
+   "p95": 0.033,
+   "max": 0.076,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_WEAK_GLOBAL_HANDLES",
+   "events": 3,
+   "p95": 0.067,
+   "max": 0.067,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_WEAK_REFERENCES_TRIVIAL",
+   "events": 3,
+   "p95": 0.059,
+   "max": 0.059,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_STRING_TABLE",
+   "events": 16,
+   "p95": 0.039,
+   "max": 0.039,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_COMPLETE_SWEEP_ARRAY_BUFFERS",
+   "events": 4,
+   "p95": 0.037,
+   "max": 0.037,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_SWEEP_TRUSTED_POINTER_TABLE",
+   "events": 4,
+   "p95": 0.036,
+   "max": 0.036,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_EXTERNAL_EPILOGUE",
+   "events": 5,
+   "p95": 0.024,
+   "max": 0.024,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_FINISH_SWEEP_ARRAY_BUFFERS",
+   "events": 4,
+   "p95": 0.024,
+   "max": 0.024,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_SWEEP_START_JOBS",
+   "events": 4,
+   "p95": 0.023,
+   "max": 0.023,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_MAPS",
+   "events": 4,
+   "p95": 0.022,
+   "max": 0.022,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_RESTORE_AND_QUARANTINE_PINNED",
+   "events": 1,
+   "p95": 0.02,
+   "max": 0.02,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_WEAK_REFERENCES_TRUSTED",
+   "events": 3,
+   "p95": 0.018,
+   "max": 0.018,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_COMPLETE_SWEEPING",
+   "events": 4,
+   "p95": 0.017,
+   "max": 0.017,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_WEAK_REFERENCES_NON_TRIVIAL",
+   "events": 2,
+   "p95": 0.017,
+   "max": 0.017,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_SCAVENGE_COLLECT_OLD_TO_NEW_PAGES",
+   "events": 1,
+   "p95": 0.015,
+   "max": 0.015,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_WEAK_COLLECTIONS",
+   "events": 4,
+   "p95": 0.015,
+   "max": 0.015,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_EXTERNAL_PROLOGUE",
+   "events": 5,
+   "p95": 0.014,
+   "max": 0.014,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_INCREMENTAL_EXTERNAL_PROLOGUE",
+   "events": 4,
+   "p95": 0.013,
+   "max": 0.013,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_FINISH_INCREMENTAL",
+   "events": 4,
+   "p95": 0.013,
+   "max": 0.013,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_FULL_CLOSURE_SERIAL",
+   "events": 4,
+   "p95": 0.013,
+   "max": 0.013,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_RESIZE_NEW_SPACE",
+   "events": 1,
+   "p95": 0.012,
+   "max": 0.012,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_INCREMENTAL_EXTERNAL_EPILOGUE",
+   "events": 4,
+   "p95": 0.011,
+   "max": 0.011,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_EPILOGUE",
+   "events": 5,
+   "p95": 0.01,
+   "max": 0.01,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS_CLIENT_HEAPS",
+   "events": 4,
+   "p95": 0.01,
+   "max": 0.01,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_EXTERNAL_STRING_TABLE",
+   "events": 2,
+   "p95": 0.009,
+   "max": 0.009,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_RETAIN_MAPS",
+   "events": 4,
+   "p95": 0.008,
+   "max": 0.008,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_FLUSHABLE_BYTECODE",
+   "events": 3,
+   "p95": 0.008,
+   "max": 0.008,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_UPDATE_POINTERS_WEAK",
+   "events": 4,
+   "p95": 0.008,
+   "max": 0.008,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_JS_WEAK_REFERENCES",
+   "events": 2,
+   "p95": 0.007,
+   "max": 0.007,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_SWEEP_NEW_LO",
+   "events": 4,
+   "p95": 0.006,
+   "max": 0.006,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EPILOGUE",
+   "events": 4,
+   "p95": 0.006,
+   "max": 0.006,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_PROLOGUE_SAFEPOINT",
+   "events": 5,
+   "p95": 0.005,
+   "max": 0.005,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_PROLOGUE",
+   "events": 4,
+   "p95": 0.005,
+   "max": 0.005,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_MARK_CLIENT_HEAPS",
+   "events": 4,
+   "p95": 0.005,
+   "max": 0.005,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_CONSERVATIVE_STACK_SCANNING",
+   "events": 4,
+   "p95": 0.005,
+   "max": 0.005,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_EVACUATE_REBALANCE",
+   "events": 4,
+   "p95": 0.005,
+   "max": 0.005,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_WEAK_LISTS",
+   "events": 2,
+   "p95": 0.005,
+   "max": 0.005,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_HEAP_PROLOGUE",
+   "events": 5,
+   "p95": 0.004,
+   "max": 0.004,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_SCAVENGER_FREE_REMEMBERED_SET",
+   "events": 1,
+   "p95": 0.004,
+   "max": 0.004,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_SWEEP_WASM_CODE_POINTER_TABLE",
+   "events": 4,
+   "p95": 0.004,
+   "max": 0.004,
+   "over16": 0
+  },
+  {
+   "name": "CrRendererMain / V8.GC_MC_CLEAR_FLUSHED_JS_FUNCTIONS",
+   "events": 3,
+   "p95": 0.003,
+   "max": 0.003,
+   "over16": 0
+  }
+ ],
+ "largest": [
+  [
+   10517.865,
+   53.208,
+   "CrGpuMain / Scheduler::RunTask"
+  ],
+  [
+   10517.868,
+   53.195,
+   "CrGpuMain / GpuChannel::ExecuteDeferredRequest"
+  ],
+  [
+   10517.884,
+   53.174,
+   "CrGpuMain / RendererRasterWorker"
+  ],
+  [
+   10517.887,
+   53.17,
+   "CrGpuMain / CommandBuffer::Flush"
+  ],
+  [
+   10517.889,
+   53.166,
+   "CrGpuMain / CommandBufferStub::OnAsyncFlush"
+  ],
+  [
+   10517.897,
+   53.151,
+   "CrGpuMain / CommandBufferService:PutChanged"
+  ],
+  [
+   8194.88,
+   33.998,
+   "CrGpuMain / Scheduler::RunTask"
+  ],
+  [
+   8195.721,
+   33.143,
+   "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+  ]
+ ],
+ "gaps": [
+  {
+   "from": 10522.6,
+   "to": 10572.9,
+   "duration": 50.3,
+   "index": 329,
+   "top": [
+    [
+     10517.865,
+     53.208,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     10517.868,
+     53.195,
+     "CrGpuMain / GpuChannel::ExecuteDeferredRequest"
+    ],
+    [
+     10517.884,
+     53.174,
+     "CrGpuMain / RendererRasterWorker"
+    ],
+    [
+     10517.887,
+     53.17,
+     "CrGpuMain / CommandBuffer::Flush"
+    ],
+    [
+     10517.889,
+     53.166,
+     "CrGpuMain / CommandBufferStub::OnAsyncFlush"
+    ],
+    [
+     10517.897,
+     53.151,
+     "CrGpuMain / CommandBufferService:PutChanged"
+    ],
+    [
+     10524.368,
+     18.118,
+     "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM"
+    ],
+    [
+     10524.377,
+     18.074,
+     "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM::Flush"
+    ]
+   ]
+  },
+  {
+   "from": 8223.7,
+   "to": 8257.2,
+   "duration": 33.5,
+   "index": 194,
+   "top": [
+    [
+     8194.88,
+     33.998,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     8195.721,
+     33.143,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+    ],
+    [
+     8195.76,
+     32.839,
+     "CrGpuMain / Graphics.Pipeline"
+    ],
+    [
+     8195.768,
+     32.759,
+     "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()"
+    ],
+    [
+     8195.785,
+     32.62,
+     "CrGpuMain / DXGISwapChainImageBacking::Present"
+    ],
+    [
+     8232.44,
+     32.031,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     8232.772,
+     31.686,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+    ],
+    [
+     8232.801,
+     31.566,
+     "CrGpuMain / Graphics.Pipeline"
+    ]
+   ]
+  },
+  {
+   "from": 8623.6,
+   "to": 8656.9,
+   "duration": 33.3,
+   "index": 217,
+   "top": [
+    [
+     8637.468,
+     18.255,
+     "CrRendererMain / FireAnimationFrame"
+    ],
+    [
+     8637.485,
+     18.229,
+     "CrRendererMain / v8.callFunction"
+    ],
+    [
+     8637.501,
+     18.208,
+     "CrRendererMain / FunctionCall"
+    ],
+    [
+     8655.725,
+     14.379,
+     "CrRendererMain / FireAnimationFrame"
+    ],
+    [
+     8655.735,
+     14.361,
+     "CrRendererMain / v8.callFunction"
+    ],
+    [
+     8655.755,
+     14.338,
+     "CrRendererMain / FunctionCall"
+    ],
+    [
+     8624.316,
+     12.876,
+     "CrRendererMain / TimerFire"
+    ],
+    [
+     8642.825,
+     9.48,
+     "CrGpuMain / Scheduler::RunTask"
+    ]
+   ]
+  },
+  {
+   "from": 9723,
+   "to": 9756.3,
+   "duration": 33.3,
+   "index": 282,
+   "top": [
+    [
+     9736.213,
+     26.273,
+     "CrRendererMain / FireAnimationFrame"
+    ],
+    [
+     9736.238,
+     26.122,
+     "CrRendererMain / v8.callFunction"
+    ],
+    [
+     9736.261,
+     26.09,
+     "CrRendererMain / FunctionCall"
+    ],
+    [
+     9725.746,
+     7.614,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     9725.807,
+     7.534,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass"
+    ],
+    [
+     9745.396,
+     5.437,
+     "CrRendererMain / CommandBufferHelper::Flush"
+    ],
+    [
+     9745.401,
+     5.424,
+     "CrRendererMain / CommandBufferProxyImpl::Flush"
+    ],
+    [
+     9755.467,
+     5.366,
+     "CrRendererMain / CommandBufferHelper::Flush"
+    ]
+   ]
+  },
+  {
+   "from": 8190.5,
+   "to": 8223.7,
+   "duration": 33.2,
+   "index": 193,
+   "top": [
+    [
+     8194.88,
+     33.998,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     8195.721,
+     33.143,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+    ],
+    [
+     8195.76,
+     32.839,
+     "CrGpuMain / Graphics.Pipeline"
+    ],
+    [
+     8195.768,
+     32.759,
+     "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()"
+    ],
+    [
+     8195.785,
+     32.62,
+     "CrGpuMain / DXGISwapChainImageBacking::Present"
+    ],
+    [
+     8191.335,
+     3.544,
+     "CrRendererMain / FireAnimationFrame"
+    ],
+    [
+     8191.361,
+     3.509,
+     "CrRendererMain / v8.callFunction"
+    ],
+    [
+     8191.389,
+     3.477,
+     "CrRendererMain / FunctionCall"
+    ]
+   ]
+  },
+  {
+   "from": 9223.2,
+   "to": 9242.5,
+   "duration": 19.3,
+   "index": 252,
+   "top": [
+    [
+     9219.378,
+     13.56,
+     "CrRendererMain / FireAnimationFrame"
+    ],
+    [
+     9219.393,
+     13.536,
+     "CrRendererMain / v8.callFunction"
+    ],
+    [
+     9219.406,
+     13.518,
+     "CrRendererMain / FunctionCall"
+    ],
+    [
+     9241.018,
+     6.347,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     9241.06,
+     6.281,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass"
+    ],
+    [
+     9222.526,
+     5.533,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     9235.522,
+     5.479,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     9235.531,
+     5.46,
+     "CrGpuMain / GpuChannel::ExecuteDeferredRequest"
+    ]
+   ]
+  },
+  {
+   "from": 10039.5,
+   "to": 10058.5,
+   "duration": 19,
+   "index": 300,
+   "top": [
+    [
+     10036.892,
+     18.902,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     10037.52,
+     18.262,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+    ],
+    [
+     10037.554,
+     18.098,
+     "CrGpuMain / Graphics.Pipeline"
+    ],
+    [
+     10037.561,
+     18.022,
+     "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()"
+    ],
+    [
+     10037.575,
+     17.987,
+     "CrGpuMain / DXGISwapChainImageBacking::Present"
+    ],
+    [
+     10037.801,
+     9.022,
+     "CrRendererMain / MinorGC"
+    ],
+    [
+     10037.816,
+     8.932,
+     "CrRendererMain / V8.GCScavenger"
+    ],
+    [
+     10039.434,
+     4.68,
+     "CrRendererMain / V8.GC_TIME_TO_SAFEPOINT"
+    ]
+   ]
+  },
+  {
+   "from": 10289.4,
+   "to": 10308.3,
+   "duration": 18.9,
+   "index": 315,
+   "top": [
+    [
+     10299.113,
+     20.093,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     10299.687,
+     19.509,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+    ],
+    [
+     10299.718,
+     19.402,
+     "CrGpuMain / Graphics.Pipeline"
+    ],
+    [
+     10299.725,
+     19.33,
+     "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()"
+    ],
+    [
+     10299.738,
+     19.298,
+     "CrGpuMain / DXGISwapChainImageBacking::Present"
+    ],
+    [
+     10282.018,
+     13.31,
+     "CrGpuMain / Scheduler::RunTask"
+    ],
+    [
+     10282.655,
+     12.661,
+     "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers"
+    ],
+    [
+     10282.686,
+     12.552,
+     "CrGpuMain / Graphics.Pipeline"
+    ]
+   ]
+  }
+ ],
+ "collections": [
+  {
+   "name": "MinorGC",
+   "at": 10037.801,
+   "duration": 9.022,
+   "nearCallback": 299,
+   "overlap": []
+  },
+  {
+   "name": "MajorGC",
+   "at": 10062.208,
+   "duration": 18.393,
+   "nearCallback": 301,
+   "overlap": []
+  },
+  {
+   "name": "MajorGC",
+   "at": 16782.354,
+   "duration": 5.812,
+   "nearCallback": 702,
+   "overlap": []
+  },
+  {
+   "name": "MajorGC",
+   "at": 22058.012,
+   "duration": 4.442,
+   "nearCallback": 1019,
+   "overlap": []
+  },
+  {
+   "name": "MajorGC",
+   "at": 27303.821,
+   "duration": 3.653,
+   "nearCallback": 1334,
+   "overlap": []
+  }
+ ],
+ "threads": [
+  {
+   "gap": 194,
+   "event": "CrGpuMain / Scheduler::RunTask",
+   "wall": 33.998,
+   "threadCPU": 2.888
+  },
+  {
+   "gap": 193,
+   "event": "CrGpuMain / Scheduler::RunTask",
+   "wall": 33.998,
+   "threadCPU": 2.888
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers",
+   "wall": 33.143,
+   "threadCPU": 2.087
+  },
+  {
+   "gap": 193,
+   "event": "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers",
+   "wall": 33.143,
+   "threadCPU": 2.087
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / Graphics.Pipeline",
+   "wall": 32.839,
+   "threadCPU": 1.933
+  },
+  {
+   "gap": 193,
+   "event": "CrGpuMain / Graphics.Pipeline",
+   "wall": 32.839,
+   "threadCPU": 1.933
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()",
+   "wall": 32.759,
+   "threadCPU": 1.859
+  },
+  {
+   "gap": 193,
+   "event": "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()",
+   "wall": 32.759,
+   "threadCPU": 1.859
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / DXGISwapChainImageBacking::Present",
+   "wall": 32.62,
+   "threadCPU": 1.831
+  },
+  {
+   "gap": 193,
+   "event": "CrGpuMain / DXGISwapChainImageBacking::Present",
+   "wall": 32.62,
+   "threadCPU": 1.831
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / Scheduler::RunTask",
+   "wall": 32.031,
+   "threadCPU": 0.852
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / SkiaOutputSurfaceImplOnGpu::SwapBuffers",
+   "wall": 31.686,
+   "threadCPU": 0.513
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / Graphics.Pipeline",
+   "wall": 31.566,
+   "threadCPU": 0.395
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / SkiaOutputDevice->ScheduleOverlays()",
+   "wall": 31.494,
+   "threadCPU": 0.328
+  },
+  {
+   "gap": 194,
+   "event": "CrGpuMain / DXGISwapChainImageBacking::Present",
+   "wall": 31.461,
+   "threadCPU": 0.299
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / TimerFire",
+   "wall": 12.876,
+   "threadCPU": 0.217
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / FireAnimationFrame",
+   "wall": 18.255,
+   "threadCPU": 1.541
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / v8.callFunction",
+   "wall": 18.229,
+   "threadCPU": 1.515
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / FunctionCall",
+   "wall": 18.208,
+   "threadCPU": 1.496
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / FireAnimationFrame",
+   "wall": 14.379,
+   "threadCPU": 0.826
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / v8.callFunction",
+   "wall": 14.361,
+   "threadCPU": 0.81
+  },
+  {
+   "gap": 217,
+   "event": "CrRendererMain / FunctionCall",
+   "wall": 14.338,
+   "threadCPU": 0.788
+  },
+  {
+   "gap": 282,
+   "event": "CrRendererMain / FireAnimationFrame",
+   "wall": 26.273,
+   "threadCPU": 2.522
+  },
+  {
+   "gap": 282,
+   "event": "CrRendererMain / v8.callFunction",
+   "wall": 26.122,
+   "threadCPU": 2.477
+  },
+  {
+   "gap": 282,
+   "event": "CrRendererMain / FunctionCall",
+   "wall": 26.09,
+   "threadCPU": 2.45
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / Scheduler::RunTask",
+   "wall": 53.208,
+   "threadCPU": 50.427
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / GpuChannel::ExecuteDeferredRequest",
+   "wall": 53.195,
+   "threadCPU": 50.415
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / RendererRasterWorker",
+   "wall": 53.174,
+   "threadCPU": 50.396
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / CommandBuffer::Flush",
+   "wall": 53.17,
+   "threadCPU": 50.393
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / CommandBufferStub::OnAsyncFlush",
+   "wall": 53.166,
+   "threadCPU": 50.39
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / CommandBufferService:PutChanged",
+   "wall": 53.151,
+   "threadCPU": 50.377
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM",
+   "wall": 18.118,
+   "threadCPU": 16.527
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+   "wall": 18.074,
+   "threadCPU": 16.491
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM",
+   "wall": 13.83,
+   "threadCPU": 13.039
+  },
+  {
+   "gap": 329,
+   "event": "CrGpuMain / RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+   "wall": 13.803,
+   "threadCPU": 13.017
+  }
+ ]
+}

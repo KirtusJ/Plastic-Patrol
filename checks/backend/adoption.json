@@ -1,0 +1,248 @@
+{
+ "steps": [
+  {
+   "command": [
+    "zig.exe",
+    "cc",
+    "-ffreestanding",
+    "-fno-stack-protector",
+    "-O2",
+    "-fno-asynchronous-unwind-tables",
+    "-fno-unwind-tables",
+    "-nostdlib",
+    "-target",
+    "x86_64-linux-gnu",
+    "-mcpu=x86_64",
+    "-c",
+    "field.c",
+    "-o",
+    "field.o"
+   ],
+   "status": 0,
+   "output": ""
+  },
+  {
+   "command": [
+    "humboldt.exe",
+    "run",
+    "ec01c.hb",
+    "field.ec",
+    "--output",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": ""
+  },
+  {
+   "command": [
+    "ec01-check.exe",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": ""
+  },
+  {
+   "command": [
+    "canary.exe",
+    "contract",
+    "check",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "field.ec01: 9 functions hold, 370 bytes, checked in 26.04ms, e73e64f79482e5dc4503b192d39bb725bbe0668f5281ea26c898bc443134b49c\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "adopt",
+    "field.o",
+    "field.ec01",
+    "-o",
+    "field.canary"
+   ],
+   "status": 0,
+   "output": "separation               accepted: 51 bytes, stack 8, always ends, found in 724.972ms\nfront                    accepted: 68 bytes, stack 8, always ends, found in 33.2647ms\nrefusals                 accepted: 64 bytes, stack 8, always ends, found in 258.5083ms\nimpact                   accepted: 75 bytes, stack 8, always ends, found in 167.3096ms\nwounds                   accepted: 13 bytes, stack 8, always ends, found in 4.0876ms\naid                      accepted: 14 bytes, stack 8, always ends, found in 8.7586ms\nshell                    accepted: 28 bytes, stack 8, always ends, found in 34.4412ms\nthreat                   accepted: 39 bytes, stack 8, always ends, found in 83.2102ms\nspend                    accepted: 25 bytes, stack 8, always ends, found in 11.4965ms\n9 of 9 accepted, 9334 bytes, 34d914965ba359d9750e8d82d4c05d067a8accf4761fba694887aacb1ece185d\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "check",
+    "--bare",
+    "field.canary"
+   ],
+   "status": 0,
+   "output": "field.canary: 9 functions hold, checked in 9.7093ms, 34d914965ba359d9750e8d82d4c05d067a8accf4761fba694887aacb1ece185d\n"
+  },
+  {
+   "command": [
+    "zig.exe",
+    "cc",
+    "-ffreestanding",
+    "-fno-stack-protector",
+    "-O2",
+    "-fno-asynchronous-unwind-tables",
+    "-fno-unwind-tables",
+    "-nostdlib",
+    "-target",
+    "wasm32-freestanding",
+    "-Wl,--no-entry",
+    "-Wl,--strip-all",
+    "-Wl,--export=separation",
+    "-Wl,--export=front",
+    "-Wl,--export=refusals",
+    "-Wl,--export=impact",
+    "-Wl,--export=wounds",
+    "-Wl,--export=aid",
+    "-Wl,--export=shell",
+    "-Wl,--export=threat",
+    "-Wl,--export=spend",
+    "field.c",
+    "-o",
+    "field.wasm"
+   ],
+   "status": 0,
+   "output": ""
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "separation",
+    "1",
+    "1",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 0\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "front",
+    "1",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 1\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "refusals",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 2\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "impact",
+    "1",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 1\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "wounds",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 0\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "aid",
+    "1",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 1\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "shell",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 0\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "threat",
+    "1",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 51\n"
+  },
+  {
+   "command": [
+    "canary.exe",
+    "call",
+    "field.canary",
+    "spend",
+    "1",
+    "1",
+    "1",
+    "--contracts",
+    "field.ec01"
+   ],
+   "status": 0,
+   "output": "result = 4\n"
+  }
+ ],
+ "files": {
+  "field.c": "499dd9007c85de44da27e6a9826a1860f074607ce59005f926c27630310ae273",
+  "field.canary": "24524317d6b1fd95ad7ff104d574eed8ff06e306213cb1fc491d0ca6e2acb53a",
+  "field.ec": "2ddb14c0bbc2a69f375ae6a8f9dccb91d8a3e3aeaf3cfe7ab4b33b0a9f5cb53d",
+  "field.ec01": "e6e10291e35879a6be48d7a06ca77a370d6cdef07c3727c9e467cde5a3b836d3",
+  "field.json": "7027b1fde00333188afc8506ce9f4403b3afc2062a05231db937058f6bc40164",
+  "field.o": "2ba98a1022ced0173e03f0a4bd72e1006021b3ae56e9304456540c9f18fc662d",
+  "field.wasm": "dae2da5bda7ac10a5ba9b497b2ef58b04c76f21ff510cbc62c3d58c6214138f5"
+ }
+}

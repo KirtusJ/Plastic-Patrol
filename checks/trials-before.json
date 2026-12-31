@@ -1,0 +1,443 @@
+[
+ {
+  "hard": false,
+  "bridge": 1,
+  "variant": 0,
+  "turn": 5,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 1,
+  "variant": 1,
+  "turn": 8,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 1,
+  "variant": 2,
+  "turn": 5,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 1,
+  "variant": 3,
+  "turn": 8,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 1,
+  "variant": 4,
+  "turn": 5,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 5,
+  "variant": 0,
+  "turn": 6,
+  "stage": 5,
+  "end": "victory",
+  "remaining": [
+   6,
+   8,
+   6
+  ],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 5,
+  "variant": 1,
+  "turn": 8,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 5,
+  "variant": 2,
+  "turn": 6,
+  "stage": 5,
+  "end": "victory",
+  "remaining": [
+   6,
+   8,
+   6
+  ],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 5,
+  "variant": 3,
+  "turn": 8,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "hard": false,
+  "bridge": 5,
+  "variant": 4,
+  "turn": 6,
+  "stage": 5,
+  "end": "victory",
+  "remaining": [
+   8,
+   8,
+   5,
+   8
+  ],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 1,
+  "variant": 0,
+  "turn": 4,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 1,
+  "variant": 1,
+  "turn": 6,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 1,
+  "variant": 2,
+  "turn": 4,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 1,
+  "variant": 3,
+  "turn": 6,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 1,
+  "variant": 4,
+  "turn": 4,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 5,
+  "variant": 0,
+  "turn": 7,
+  "stage": 3,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    6
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 5,
+  "variant": 1,
+  "turn": 8,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 5,
+  "variant": 2,
+  "turn": 7,
+  "stage": 3,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    6
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 5,
+  "variant": 3,
+  "turn": 8,
+  "stage": 2,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "hard": true,
+  "bridge": 5,
+  "variant": 4,
+  "turn": 7,
+  "stage": 3,
+  "end": "defeat",
+  "remaining": [],
+  "history": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    6
+   ]
+  ]
+ }
+]

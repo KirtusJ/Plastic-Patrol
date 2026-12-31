@@ -1,0 +1,15 @@
+{
+ "seed": 203741,
+ "meshes": 156,
+ "vertices": 167222,
+ "triangles": 292636,
+ "cameras": 1000,
+ "classified": 81000,
+ "discarded": 24651,
+ "projected": 4046000,
+ "inside": 2228521,
+ "maxRadialExcess": 0,
+ "packedBytes": 3262686,
+ "cells": 3072,
+ "foldTransitions": 393216
+}

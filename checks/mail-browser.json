@@ -1,0 +1,262 @@
+{
+ "errors": [],
+ "network": [],
+ "sizes": [
+  {
+   "size": [
+    390,
+    844
+   ],
+   "off": [],
+   "covered": [],
+   "missed": [],
+   "span": 56.615966934109395,
+   "angle": 1.5707963267948966,
+   "scale": 1
+  },
+  {
+   "size": [
+    320,
+    568
+   ],
+   "off": [],
+   "covered": [],
+   "missed": [],
+   "span": 62.60849423993139,
+   "angle": 1.5707963267948966,
+   "scale": 1
+  },
+  {
+   "size": [
+    844,
+    390
+   ],
+   "off": [],
+   "covered": [],
+   "missed": [],
+   "span": 24.381101596874107,
+   "angle": 0.062,
+   "scale": 1
+  },
+  {
+   "size": [
+    1024,
+    768
+   ],
+   "off": [],
+   "covered": [],
+   "missed": [],
+   "span": 33.2958235508051,
+   "angle": 0.062,
+   "scale": 1
+  },
+  {
+   "size": [
+    1366,
+    768
+   ],
+   "off": [],
+   "covered": [],
+   "missed": [],
+   "span": 24.959680319197968,
+   "angle": 0.062,
+   "scale": 1
+  },
+  {
+   "size": [
+    1920,
+    1080
+   ],
+   "off": [],
+   "covered": [],
+   "missed": [],
+   "span": 24.971867663103826,
+   "angle": 0.062,
+   "scale": 1
+  }
+ ],
+ "replayed": 56,
+ "lockResume": [
+  true,
+  true
+ ],
+ "end": {
+  "dialog": "victory",
+  "turn": 8,
+  "medals": [
+   [
+    "Full complement",
+    "Keep all four Greens standing.",
+    false
+   ],
+   [
+    "Return to sender",
+    "Dodge a whole salvo or stop Red before he can fire.",
+    true
+   ],
+   [
+    "On the dot",
+    "Deliver the mail within eight turns.",
+    true
+   ]
+  ],
+  "mail": null,
+  "creek": {
+   "version": 3,
+   "turn": 1,
+   "stage": 0,
+   "next": 9,
+   "units": [
+    {
+     "id": 0,
+     "kind": "captain",
+     "i": 1,
+     "j": 4,
+     "side": 0,
+     "hp": 12,
+     "max": 12,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": 2.18
+    },
+    {
+     "id": 1,
+     "kind": "rifle",
+     "i": 1,
+     "j": 6,
+     "side": 0,
+     "hp": 10,
+     "max": 10,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": 2.18
+    },
+    {
+     "id": 2,
+     "kind": "radio",
+     "i": 0,
+     "j": 3,
+     "side": 0,
+     "hp": 10,
+     "max": 10,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": 2.18
+    },
+    {
+     "id": 3,
+     "kind": "sentry",
+     "i": 2,
+     "j": 2,
+     "side": 1,
+     "hp": 4,
+     "max": 4,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": -0.94
+    },
+    {
+     "id": 4,
+     "kind": "tan",
+     "i": 4,
+     "j": 1,
+     "side": 1,
+     "hp": 5,
+     "max": 5,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": -0.94
+    },
+    {
+     "id": 5,
+     "kind": "tan",
+     "i": 4,
+     "j": 4,
+     "side": 1,
+     "hp": 5,
+     "max": 5,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": -0.94
+    },
+    {
+     "id": 6,
+     "kind": "tan",
+     "i": 7,
+     "j": 2,
+     "side": 1,
+     "hp": 5,
+     "max": 5,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    },
+    {
+     "id": 7,
+     "kind": "heavy",
+     "i": 9,
+     "j": 3,
+     "side": 1,
+     "hp": 7,
+     "max": 7,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    },
+    {
+     "id": 8,
+     "kind": "sentry",
+     "i": 10,
+     "j": 1,
+     "side": 1,
+     "hp": 4,
+     "max": 4,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    }
+   ],
+   "kits": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "flags": 0,
+   "hold": 0,
+   "end": null,
+   "kills": 0,
+   "shots": 0,
+   "marches": 0,
+   "hard": false
+  },
+  "scale": 1
+ },
+ "reload": true
+}

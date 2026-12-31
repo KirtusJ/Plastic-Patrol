@@ -1,0 +1,33 @@
+{
+ "combos": [
+  [
+   "zoom",
+   2
+  ],
+  [
+   "creek",
+   2
+  ],
+  [
+   "sweep",
+   2
+  ],
+  [
+   "late",
+   1
+  ],
+  [
+   "plain",
+   1
+  ],
+  [
+   "case",
+   1
+  ]
+ ],
+ "note": "Your zoom test averaged 59.7 FPS at 1366 × 820. The 95th percentile was 16.8 ms. Export CSV to keep your run.",
+ "rows": 5913,
+ "cancel": true,
+ "errors": [],
+ "net": []
+}

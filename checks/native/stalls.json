@@ -1,0 +1,1945 @@
+{
+ "units": "Per-frame milliseconds. Elapsed seconds at the end of each interval. Quartets are median, p95, p99, maximum. External clocks aligned by browser timeOrigin.",
+ "historical": {
+  "summary": {
+   "duration": 44.992,
+   "samples": 2652,
+   "fps": 58.921,
+   "intervals": [
+    16.7,
+    16.8,
+    17.6,
+    283.2
+   ],
+   "over25": 15,
+   "over50": 5,
+   "atLeast100": 4
+  },
+  "delays": [
+   {
+    "frame": 1831,
+    "at": 30.634,
+    "ms": 50.1,
+    "before": {
+     "submit": 1.3,
+     "calls": 196,
+     "triangles": 326436,
+     "zoom": 1.578,
+     "scale": 0.81
+    },
+    "after": {
+     "submit": 1.1,
+     "calls": 211,
+     "triangles": 341996,
+     "zoom": 1.371,
+     "scale": 0.81
+    }
+   },
+   {
+    "frame": 1832,
+    "at": 30.75,
+    "ms": 116.8,
+    "before": {
+     "submit": 1.1,
+     "calls": 211,
+     "triangles": 341996,
+     "zoom": 1.371,
+     "scale": 0.81
+    },
+    "after": {
+     "submit": 1.5,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 1.122,
+     "scale": 0.81
+    }
+   },
+   {
+    "frame": 1835,
+    "at": 30.917,
+    "ms": 133.2,
+    "before": {
+     "submit": 1.8,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 0.995,
+     "scale": 0.81
+    },
+    "after": {
+     "submit": 1.5,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 0.849,
+     "scale": 0.81
+    }
+   },
+   {
+    "frame": 1836,
+    "at": 31.2,
+    "ms": 283.2,
+    "before": {
+     "submit": 1.5,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 0.849,
+     "scale": 0.81
+    },
+    "after": {
+     "submit": 2.5,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 1.056,
+     "scale": 0.81
+    }
+   },
+   {
+    "frame": 1837,
+    "at": 31.333,
+    "ms": 133.1,
+    "before": {
+     "submit": 2.5,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 1.056,
+     "scale": 0.81
+    },
+    "after": {
+     "submit": 0.8,
+     "calls": 113,
+     "triangles": 174966,
+     "zoom": 2.275,
+     "scale": 0.81
+    }
+   }
+  ],
+  "clusterMs": 699.4
+ },
+ "aligned": {
+  "summary": {
+   "duration": 30.001,
+   "samples": 1732,
+   "fps": 57.699,
+   "intervals": [
+    16.7,
+    17.1,
+    33.4,
+    49.8
+   ],
+   "over25": 69,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 1732,
+   "submits": [
+    1,
+    2.5,
+    4.1,
+    9.9
+   ],
+   "gpu": [
+    11.928,
+    15.688,
+    17.477,
+    25.955
+   ],
+   "callbackIntervals": [
+    16.8,
+    21.8,
+    25.3,
+    61.7
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": false
+  },
+  "delays": []
+ },
+ "beforeErratic": {
+  "summary": {
+   "duration": 44.993,
+   "samples": 2513,
+   "fps": 55.831,
+   "intervals": [
+    16.7,
+    33.3,
+    33.5,
+    66.7
+   ],
+   "over25": 182,
+   "over50": 4,
+   "atLeast100": 0,
+   "measuredDraws": 2513,
+   "submits": [
+    1.6,
+    3.9,
+    7.4,
+    15.2
+   ],
+   "gpu": [
+    11.644,
+    16.428,
+    19.865,
+    27.083
+   ],
+   "callbackIntervals": [
+    17,
+    25.5,
+    32.9,
+    64.6
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 1,
+   "verifiedNative": false
+  },
+  "delays": [
+   {
+    "frame": 42,
+    "at": 0.766,
+    "ms": 66.7,
+    "before": {
+     "submit": 1.6,
+     "calls": 105,
+     "triangles": 213300,
+     "zoom": 2.397,
+     "scale": 1,
+     "gpu": 13.494,
+     "age": 51.5,
+     "timerGap": 47,
+     "begin": 5668.1,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 12,
+     "calls": 116,
+     "triangles": 211024,
+     "zoom": 2.119,
+     "scale": 1,
+     "gpu": 14.024,
+     "age": 25.8,
+     "timerGap": 75.4,
+     "begin": 5738.9,
+     "input": 7
+    },
+    "callbackInterval": 41,
+    "tasks": [
+     [
+      5668,
+      69
+     ]
+    ],
+    "external": [
+     {
+      "start": 5586.9,
+      "end": 5834.9,
+      "ms": 248,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 5397.9,
+     "to": 5834.9,
+     "idleDelta": 0,
+     "busyDelta": 6953
+    }
+   },
+   {
+    "frame": 229,
+    "at": 4.148,
+    "ms": 66.6,
+    "before": {
+     "submit": 1.7,
+     "calls": 211,
+     "triangles": 182138,
+     "zoom": 1.359,
+     "scale": 1,
+     "gpu": 13.093,
+     "age": 10.5,
+     "timerGap": 7.2,
+     "begin": 9049.1,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 1.5,
+     "calls": 218,
+     "triangles": 185400,
+     "zoom": 1.27,
+     "scale": 1,
+     "gpu": 14.049,
+     "age": 3.2,
+     "timerGap": 7,
+     "begin": 9108.5,
+     "input": 0.2
+    },
+    "callbackInterval": 59.3,
+    "tasks": [],
+    "external": [
+     {
+      "start": 9088.9,
+      "end": 9129.9,
+      "ms": 41,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 8976.9,
+     "to": 9254.9,
+     "idleDelta": 0,
+     "busyDelta": 2327
+    }
+   },
+   {
+    "frame": 1233,
+    "at": 22.538,
+    "ms": 50.1,
+    "before": {
+     "submit": 1.2,
+     "calls": 38,
+     "triangles": 99421,
+     "zoom": 3.889,
+     "scale": 1,
+     "gpu": 8.649,
+     "age": 3.6,
+     "timerGap": 8.5,
+     "begin": 27449.3,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 1.1,
+     "calls": 38,
+     "triangles": 99421,
+     "zoom": 4.077,
+     "scale": 1,
+     "gpu": 8.532,
+     "age": 15.2,
+     "timerGap": 11.7,
+     "begin": 27511.1,
+     "input": 0.1
+    },
+    "callbackInterval": 61.7,
+    "tasks": [],
+    "external": [
+     {
+      "start": 27434.9,
+      "end": 27494.9,
+      "ms": 60,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 27265.9,
+     "to": 27522.9,
+     "idleDelta": 0,
+     "busyDelta": 2108
+    }
+   },
+   {
+    "frame": 1753,
+    "at": 31.6,
+    "ms": 66.6,
+    "before": {
+     "submit": 4.3,
+     "calls": 40,
+     "triangles": 123009,
+     "zoom": 3.682,
+     "scale": 1,
+     "gpu": 7.408,
+     "age": 6.4,
+     "timerGap": 10,
+     "begin": 36494.3,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 1.9,
+     "calls": 38,
+     "triangles": 119073,
+     "zoom": 3.962,
+     "scale": 1,
+     "gpu": 7.645,
+     "age": 3.2,
+     "timerGap": 10.3,
+     "begin": 36559.9,
+     "input": 0.2
+    },
+    "callbackInterval": 63.4,
+    "tasks": [],
+    "external": [],
+    "counters": {
+     "from": 36427.9,
+     "to": 36679.9,
+     "idleDelta": 0,
+     "busyDelta": 2075
+    }
+   }
+  ]
+ },
+ "beforeSweep": {
+  "summary": {
+   "duration": 44.993,
+   "samples": 2611,
+   "fps": 58.01,
+   "intervals": [
+    16.7,
+    17.2,
+    33.4,
+    50.1
+   ],
+   "over25": 87,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 2611,
+   "submits": [
+    1.6,
+    3.9,
+    6.2,
+    21
+   ],
+   "gpu": [
+    11.766,
+    15.863,
+    18.242,
+    26.698
+   ],
+   "callbackIntervals": [
+    16.8,
+    22.3,
+    27.2,
+    54.8
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": false
+  },
+  "delays": [
+   {
+    "frame": 1085,
+    "at": 18.807,
+    "ms": 50.1,
+    "before": {
+     "submit": 0.7,
+     "calls": 40,
+     "triangles": 123009,
+     "zoom": 3.72,
+     "scale": 1,
+     "gpu": 9.048,
+     "age": 11.4,
+     "timerGap": 6.9,
+     "begin": 23700.7,
+     "input": 0
+    },
+    "after": {
+     "submit": 1.5,
+     "calls": 40,
+     "triangles": 123009,
+     "zoom": 3.998,
+     "scale": 1,
+     "gpu": 8.522,
+     "age": 9.7,
+     "timerGap": 8.5,
+     "begin": 23748.3,
+     "input": 0.1
+    },
+    "callbackInterval": 48.4,
+    "tasks": [],
+    "external": [
+     {
+      "start": 23713.8,
+      "end": 23765.8,
+      "ms": 52,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 23667.8,
+     "to": 23917.8,
+     "idleDelta": 0,
+     "busyDelta": 2033
+    }
+   }
+  ]
+ },
+ "control": {
+  "summary": {
+   "duration": 25.003,
+   "samples": 1502,
+   "fps": 60.032,
+   "intervals": [
+    16.7,
+    16.8,
+    16.8,
+    16.9
+   ],
+   "over25": 0,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 0,
+   "submits": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "gpu": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "callbackIntervals": [
+    16.7,
+    16.9,
+    17.5,
+    22.6
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": false
+  },
+  "delays": []
+ },
+ "creekZoom": {
+  "summary": {
+   "duration": 45.009,
+   "samples": 2674,
+   "fps": 59.388,
+   "intervals": [
+    16.7,
+    16.8,
+    33,
+    49.9
+   ],
+   "over25": 28,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 2674,
+   "submits": [
+    0.9,
+    2,
+    3.5,
+    14
+   ],
+   "gpu": [
+    10.261,
+    12.956,
+    15.809,
+    26.918
+   ],
+   "callbackIntervals": [
+    16.7,
+    19.7,
+    25.6,
+    42.5
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": []
+ },
+ "nativeErratic": {
+  "summary": {
+   "duration": 44.976,
+   "samples": 2650,
+   "fps": 58.898,
+   "intervals": [
+    16.7,
+    16.9,
+    33.3,
+    50.5
+   ],
+   "over25": 49,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 2650,
+   "submits": [
+    0.9,
+    2.1,
+    3.9,
+    30.4
+   ],
+   "gpu": [
+    9.824,
+    13.224,
+    17.177,
+    30.255
+   ],
+   "callbackIntervals": [
+    16.7,
+    21.2,
+    27,
+    44.9
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 1324,
+    "at": 22.538,
+    "ms": 50.5,
+    "before": {
+     "submit": 1,
+     "calls": 38,
+     "triangles": 99421,
+     "zoom": 3.911,
+     "scale": 1,
+     "gpu": 5.449,
+     "age": 18.2,
+     "timerGap": 6.7,
+     "begin": 27734.3,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 0.7,
+     "calls": 36,
+     "triangles": 99165,
+     "zoom": 4.098,
+     "scale": 1,
+     "gpu": 5.374,
+     "age": 3.6,
+     "timerGap": 12.1,
+     "begin": 27772,
+     "input": 0.7
+    },
+    "callbackInterval": 35.9,
+    "tasks": [],
+    "browserFrames": [],
+    "external": [
+     {
+      "start": 27714.5,
+      "end": 27800.5,
+      "ms": 86,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 27209.5,
+     "to": 28258.5,
+     "idleDelta": 0,
+     "busyDelta": 8637
+    }
+   }
+  ]
+ },
+ "nativeLate": {
+  "summary": {
+   "duration": 90.002,
+   "samples": 5396,
+   "fps": 59.943,
+   "intervals": [
+    16.7,
+    16.8,
+    17,
+    66.7
+   ],
+   "over25": 6,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 5396,
+   "submits": [
+    0.9,
+    2.5,
+    5.1,
+    12.6
+   ],
+   "gpu": [
+    10.328,
+    12.634,
+    15.186,
+    23.68
+   ],
+   "callbackIntervals": [
+    16.6,
+    19.1,
+    22.9,
+    71
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 55,
+    "at": 0.966,
+    "ms": 66.7,
+    "before": {
+     "submit": 2.2,
+     "calls": 236,
+     "triangles": 208718,
+     "zoom": 1.214,
+     "scale": 1,
+     "gpu": 12.102,
+     "age": 2.9,
+     "timerGap": 11,
+     "begin": 6716.3,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 3.3,
+     "calls": 237,
+     "triangles": 167974,
+     "zoom": 1.1,
+     "scale": 1,
+     "gpu": 11.121,
+     "age": 7.2,
+     "timerGap": 11.7,
+     "begin": 6785.9,
+     "input": 0.1
+    },
+    "callbackInterval": 71,
+    "tasks": [],
+    "browserFrames": [
+     {
+      "start": 6719.600000023842,
+      "duration": 72.19999998807907,
+      "render": 6785.800000011921,
+      "layout": 6791.5,
+      "block": 0,
+      "scripts": []
+     }
+    ],
+    "external": [
+     {
+      "start": 6692.6,
+      "end": 6739.6,
+      "ms": 47,
+      "counterOnSameTick": false
+     },
+     {
+      "start": 6767.6,
+      "end": 6807.6,
+      "ms": 40,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 6495.6,
+     "to": 7008.6,
+     "idleDelta": 0,
+     "busyDelta": 4217
+    }
+   }
+  ]
+ },
+ "nativePlain": {
+  "summary": {
+   "duration": 90.002,
+   "samples": 5312,
+   "fps": 59.01,
+   "intervals": [
+    16.7,
+    16.9,
+    33.3,
+    49.9
+   ],
+   "over25": 88,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 5312,
+   "submits": [
+    0.8,
+    2,
+    3.5,
+    16.3
+   ],
+   "gpu": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "callbackIntervals": [
+    16.7,
+    20.9,
+    27,
+    52
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": []
+ },
+ "nativeSweep": {
+  "summary": {
+   "duration": 44.992,
+   "samples": 2702,
+   "fps": 60.032,
+   "intervals": [
+    16.7,
+    16.8,
+    16.8,
+    17.7
+   ],
+   "over25": 0,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 2702,
+   "submits": [
+    0.9,
+    2,
+    3.8,
+    15.5
+   ],
+   "gpu": [
+    10.705,
+    13.414,
+    15.225,
+    21.049
+   ],
+   "callbackIntervals": [
+    16.6,
+    18.3,
+    21.2,
+    30.4
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": []
+ },
+ "nativeTrace": {
+  "summary": {
+   "duration": 24.986,
+   "samples": 1495,
+   "fps": 59.792,
+   "intervals": [
+    16.7,
+    16.8,
+    18.1,
+    50.3
+   ],
+   "over25": 5,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 1495,
+   "submits": [
+    1.1,
+    5,
+    12.3,
+    25.5
+   ],
+   "gpu": [
+    11.302,
+    14.435,
+    18.278,
+    57.15
+   ],
+   "callbackIntervals": [
+    16.6,
+    21.5,
+    28.4,
+    54.5
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 329,
+    "at": 5.581,
+    "ms": 50.3,
+    "before": {
+     "submit": 2.5,
+     "calls": 38,
+     "triangles": 99421,
+     "zoom": 3.949,
+     "scale": 1,
+     "gpu": 6.467,
+     "age": 5.7,
+     "timerGap": 15.3,
+     "begin": 10525.7,
+     "input": 0.3
+    },
+    "after": {
+     "submit": 5.1,
+     "calls": 38,
+     "triangles": 99421,
+     "zoom": 3.882,
+     "scale": 1,
+     "gpu": 6.415,
+     "age": 9.8,
+     "timerGap": 15.9,
+     "begin": 10577.5,
+     "input": 1.1
+    },
+    "callbackInterval": 54.4,
+    "tasks": [],
+    "browserFrames": [
+     {
+      "start": 10534.399999976158,
+      "duration": 50.69999998807907,
+      "render": 10576.899999976158,
+      "layout": 10584.399999976158,
+      "block": 0,
+      "scripts": []
+     }
+    ],
+    "external": [
+     {
+      "start": 10500.8,
+      "end": 10550.8,
+      "ms": 50,
+      "counterOnSameTick": false
+     },
+     {
+      "start": 10570.8,
+      "end": 10616.8,
+      "ms": 46,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 10014.8,
+     "to": 11062.8,
+     "idleDelta": 0,
+     "busyDelta": 8655
+    }
+   }
+  ]
+ },
+ "oak": {
+  "summary": {
+   "duration": 44.992,
+   "samples": 2701,
+   "fps": 60.01,
+   "intervals": [
+    16.7,
+    16.8,
+    17.1,
+    33.2
+   ],
+   "over25": 2,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 2701,
+   "submits": [
+    0.9,
+    1.9,
+    4.3,
+    24.7
+   ],
+   "gpu": [
+    10.872,
+    12.902,
+    13.699,
+    16.891
+   ],
+   "callbackIntervals": [
+    16.7,
+    17.9,
+    21.5,
+    42
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": false
+  },
+  "delays": []
+ },
+ "oakLate": {
+  "summary": {
+   "duration": 90,
+   "samples": 5379,
+   "fps": 59.755,
+   "intervals": [
+    16.7,
+    16.8,
+    17,
+    199.9
+   ],
+   "over25": 10,
+   "over50": 2,
+   "atLeast100": 1,
+   "measuredDraws": 5379,
+   "submits": [
+    1,
+    1.9,
+    4.8,
+    42
+   ],
+   "gpu": [
+    10.2,
+    12.102,
+    13.236,
+    19.506
+   ],
+   "callbackIntervals": [
+    16.7,
+    17.8,
+    21.3,
+    119.4
+   ],
+   "callbackAtLeast100": 3,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 2,
+   "verifiedNative": false
+  },
+  "delays": [
+   {
+    "frame": 4690,
+    "at": 78.23,
+    "ms": 40,
+    "before": {
+     "submit": 1.1,
+     "calls": 223,
+     "triangles": 208200,
+     "zoom": 1.28,
+     "scale": 1,
+     "gpu": 11.896,
+     "age": 1.6,
+     "timerGap": 7.5,
+     "begin": 83423.6,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 1.8,
+     "calls": 222,
+     "triangles": 208060,
+     "zoom": 1.325,
+     "scale": 1,
+     "gpu": 14.77,
+     "age": 81,
+     "timerGap": 114.3,
+     "begin": 83542.2,
+     "input": 0.2
+    },
+    "callbackInterval": 119.4,
+    "tasks": [],
+    "external": [
+     {
+      "start": 83425.9,
+      "end": 83564.9,
+      "ms": 139,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 83203.9,
+     "to": 83564.9,
+     "idleDelta": 0,
+     "busyDelta": 3173
+    }
+   },
+   {
+    "frame": 4691,
+    "at": 78.307,
+    "ms": 77.1,
+    "before": {
+     "submit": 1.8,
+     "calls": 222,
+     "triangles": 208060,
+     "zoom": 1.325,
+     "scale": 1,
+     "gpu": 14.77,
+     "age": 81,
+     "timerGap": 114.3,
+     "begin": 83542.2,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 1,
+     "calls": 76,
+     "triangles": 84540,
+     "zoom": 3.178,
+     "scale": 1,
+     "gpu": 10.134,
+     "age": 9.5,
+     "timerGap": 117.5,
+     "begin": 83547.6,
+     "input": 0.6
+    },
+    "callbackInterval": 5.6,
+    "tasks": [],
+    "external": [
+     {
+      "start": 83425.9,
+      "end": 83564.9,
+      "ms": 139,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 83203.9,
+     "to": 83564.9,
+     "idleDelta": 0,
+     "busyDelta": 3173
+    }
+   },
+   {
+    "frame": 5121,
+    "at": 85.486,
+    "ms": 16.6,
+    "before": {
+     "submit": 0.9,
+     "calls": 146,
+     "triangles": 143395,
+     "zoom": 1.867,
+     "scale": 1,
+     "gpu": 10.152,
+     "age": 6,
+     "timerGap": 8.3,
+     "begin": 90707.7,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 0.6,
+     "calls": 189,
+     "triangles": 156732,
+     "zoom": 1.652,
+     "scale": 1,
+     "gpu": 10.725,
+     "age": 107.7,
+     "timerGap": 124.7,
+     "begin": 90826.3,
+     "input": 0.2
+    },
+    "callbackInterval": 118.3,
+    "tasks": [
+     [
+      90707.4,
+      118
+     ],
+     [
+      90826.2,
+      103
+     ]
+    ],
+    "external": [
+     {
+      "start": 90700.9,
+      "end": 91060.9,
+      "ms": 360,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 90547.9,
+     "to": 91060.9,
+     "idleDelta": 0,
+     "busyDelta": 4626
+    }
+   },
+   {
+    "frame": 5122,
+    "at": 85.686,
+    "ms": 199.9,
+    "before": {
+     "submit": 0.6,
+     "calls": 189,
+     "triangles": 156732,
+     "zoom": 1.652,
+     "scale": 1,
+     "gpu": 10.725,
+     "age": 107.7,
+     "timerGap": 124.7,
+     "begin": 90826.3,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 0.9,
+     "calls": 185,
+     "triangles": 170520,
+     "zoom": 1.826,
+     "scale": 1,
+     "gpu": 10.076,
+     "age": 11.9,
+     "timerGap": 105.5,
+     "begin": 90930,
+     "input": 0.7
+    },
+    "callbackInterval": 104.1,
+    "tasks": [
+     [
+      90707.4,
+      118
+     ],
+     [
+      90826.2,
+      103
+     ]
+    ],
+    "external": [
+     {
+      "start": 90700.9,
+      "end": 91060.9,
+      "ms": 360,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 90547.9,
+     "to": 91060.9,
+     "idleDelta": 0,
+     "busyDelta": 4626
+    }
+   }
+  ]
+ },
+ "oakStageErratic": {
+  "summary": {
+   "duration": 44.992,
+   "samples": 2617,
+   "fps": 58.143,
+   "intervals": [
+    16.7,
+    17.1,
+    33.3,
+    83.3
+   ],
+   "over25": 80,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 2617,
+   "submits": [
+    1,
+    2.8,
+    4.8,
+    21.4
+   ],
+   "gpu": [
+    10.032,
+    14.208,
+    20.147,
+    41.94
+   ],
+   "callbackIntervals": [
+    16.7,
+    22.8,
+    30.3,
+    88
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 746,
+    "at": 13.11,
+    "ms": 83.3,
+    "before": {
+     "submit": 2.5,
+     "calls": 218,
+     "triangles": 347250,
+     "zoom": 1.249,
+     "scale": 1,
+     "gpu": 10.446,
+     "age": 3.5,
+     "timerGap": 7.8,
+     "begin": 18105.3,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 1.7,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 1.082,
+     "scale": 1,
+     "gpu": 8.861,
+     "age": 8.2,
+     "timerGap": 7.3,
+     "begin": 18194,
+     "input": 0.3
+    },
+    "callbackInterval": 88,
+    "tasks": [],
+    "external": [],
+    "counters": {
+     "from": 17878.6,
+     "to": 18418.6,
+     "idleDelta": 0,
+     "busyDelta": 4796
+    }
+   }
+  ]
+ },
+ "oakStageLate": {
+  "summary": {
+   "duration": 90.002,
+   "samples": 5360,
+   "fps": 59.543,
+   "intervals": [
+    16.7,
+    16.8,
+    17.4,
+    50.3
+   ],
+   "over25": 41,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 5360,
+   "submits": [
+    0.9,
+    1.7,
+    2.7,
+    10
+   ],
+   "gpu": [
+    9.75,
+    12.308,
+    15.766,
+    30.574
+   ],
+   "callbackIntervals": [
+    16.7,
+    18.5,
+    25.1,
+    58
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 4741,
+    "at": 79.374,
+    "ms": 50.3,
+    "before": {
+     "submit": 0.9,
+     "calls": 220,
+     "triangles": 193998,
+     "zoom": 1.451,
+     "scale": 1,
+     "gpu": 11.094,
+     "age": 10.2,
+     "timerGap": 8.1,
+     "begin": 84502.7,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 0.8,
+     "calls": 207,
+     "triangles": 196598,
+     "zoom": 1.508,
+     "scale": 1,
+     "gpu": 11.044,
+     "age": 10.2,
+     "timerGap": 6.6,
+     "begin": 84553,
+     "input": 0.2
+    },
+    "callbackInterval": 50.3,
+    "tasks": [],
+    "external": [],
+    "counters": {
+     "from": 84236,
+     "to": 84758,
+     "idleDelta": 0,
+     "busyDelta": 4204
+    }
+   }
+  ]
+ },
+ "oakStagePlain": {
+  "summary": {
+   "duration": 90.002,
+   "samples": 5389,
+   "fps": 59.866,
+   "intervals": [
+    16.7,
+    16.8,
+    17,
+    50
+   ],
+   "over25": 14,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 5389,
+   "submits": [
+    0.8,
+    1.8,
+    3.2,
+    31.9
+   ],
+   "gpu": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "callbackIntervals": [
+    16.7,
+    17.7,
+    21.8,
+    46.5
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": []
+ },
+ "oakStageSweep": {
+  "summary": {
+   "duration": 45.009,
+   "samples": 2646,
+   "fps": 58.766,
+   "intervals": [
+    16.7,
+    17,
+    33.4,
+    50.1
+   ],
+   "over25": 56,
+   "over50": 1,
+   "atLeast100": 0,
+   "measuredDraws": 2646,
+   "submits": [
+    1.1,
+    3.1,
+    6.2,
+    18.5
+   ],
+   "gpu": [
+    9.429,
+    13.981,
+    18.528,
+    24.264
+   ],
+   "callbackIntervals": [
+    16.7,
+    22.2,
+    28.8,
+    52.2
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 739,
+    "at": 12.743,
+    "ms": 50.1,
+    "before": {
+     "submit": 1.1,
+     "calls": 71,
+     "triangles": 179063,
+     "zoom": 2.991,
+     "scale": 1,
+     "gpu": 6.547,
+     "age": 1.6,
+     "timerGap": 7,
+     "begin": 18087.3,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 1.4,
+     "calls": 57,
+     "triangles": 149275,
+     "zoom": 3.408,
+     "scale": 1,
+     "gpu": 5.885,
+     "age": 3.7,
+     "timerGap": 9.2,
+     "begin": 18139.2,
+     "input": 0.7
+    },
+    "callbackInterval": 52.2,
+    "tasks": [],
+    "external": [
+     {
+      "start": 18074.2,
+      "end": 18124.2,
+      "ms": 50,
+      "counterOnSameTick": false
+     },
+     {
+      "start": 18124.2,
+      "end": 18158.2,
+      "ms": 34,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 17985.2,
+     "to": 18245.2,
+     "idleDelta": 0,
+     "busyDelta": 2047
+    }
+   }
+  ]
+ },
+ "oldTrace": {
+  "summary": {
+   "duration": 26.003,
+   "samples": 1519,
+   "fps": 58.379,
+   "intervals": [
+    16.7,
+    17,
+    33.4,
+    50
+   ],
+   "over25": 42,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 1519,
+   "submits": [
+    1.4,
+    3.9,
+    6.7,
+    12.6
+   ],
+   "gpu": [
+    12.564,
+    16.232,
+    17.635,
+    25.189
+   ],
+   "callbackIntervals": [
+    16.7,
+    21.6,
+    27.9,
+    42.5
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": false
+  },
+  "delays": []
+ },
+ "trainPlain": {
+  "summary": {
+   "duration": 44.993,
+   "samples": 2662,
+   "fps": 59.143,
+   "intervals": [
+    16.7,
+    16.9,
+    33.1,
+    50
+   ],
+   "over25": 38,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 2662,
+   "submits": [
+    1.1,
+    2.4,
+    4.1,
+    15
+   ],
+   "gpu": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "callbackIntervals": [
+    16.7,
+    20.4,
+    26.9,
+    48.1
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": []
+ },
+ "trainSweep": {
+  "summary": {
+   "duration": 45.009,
+   "samples": 2673,
+   "fps": 59.366,
+   "intervals": [
+    16.7,
+    16.8,
+    33.1,
+    50.3
+   ],
+   "over25": 28,
+   "over50": 2,
+   "atLeast100": 0,
+   "measuredDraws": 2673,
+   "submits": [
+    0.9,
+    2.3,
+    3.7,
+    16.5
+   ],
+   "gpu": [
+    9.892,
+    13.21,
+    18.059,
+    37.528
+   ],
+   "callbackIntervals": [
+    16.7,
+    19.5,
+    26.9,
+    57.6
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 5,
+    "at": 0.117,
+    "ms": 50.1,
+    "before": {
+     "submit": 1.1,
+     "calls": 213,
+     "triangles": 360614,
+     "zoom": 1.264,
+     "scale": 1,
+     "gpu": 11.902,
+     "age": 1.7,
+     "timerGap": 8.6,
+     "begin": 5591.7,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 1.3,
+     "calls": 220,
+     "triangles": 205920,
+     "zoom": 1.099,
+     "scale": 1,
+     "gpu": 10.675,
+     "age": 9.2,
+     "timerGap": 7.3,
+     "begin": 5649.1,
+     "input": 0.1
+    },
+    "callbackInterval": 57.6,
+    "tasks": [],
+    "browserFrames": [
+     {
+      "start": 5593.899999976158,
+      "duration": 57.10000002384186,
+      "render": 5649,
+      "layout": 5650.699999988079,
+      "block": 0,
+      "scripts": []
+     }
+    ],
+    "external": [
+     {
+      "start": 5641.9,
+      "end": 5694.9,
+      "ms": 53,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 5255.9,
+     "to": 5769.9,
+     "idleDelta": 0,
+     "busyDelta": 4172
+    }
+   },
+   {
+    "frame": 682,
+    "at": 11.694,
+    "ms": 50.3,
+    "before": {
+     "submit": 0.6,
+     "calls": 35,
+     "triangles": 98669,
+     "zoom": 4.018,
+     "scale": 1,
+     "gpu": 6.517,
+     "age": 13.1,
+     "timerGap": 9.6,
+     "begin": 17180.7,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 1.1,
+     "calls": 36,
+     "triangles": 98809,
+     "zoom": 3.839,
+     "scale": 1,
+     "gpu": 6.596,
+     "age": 14.5,
+     "timerGap": 7.8,
+     "begin": 17232,
+     "input": 0.1
+    },
+    "callbackInterval": 51.7,
+    "tasks": [],
+    "browserFrames": [
+     {
+      "start": 17182.799999952316,
+      "duration": 51,
+      "render": 17231.799999952316,
+      "layout": 17233.5,
+      "block": 0,
+      "scripts": []
+     }
+    ],
+    "external": [
+     {
+      "start": 17075.9,
+      "end": 17286.9,
+      "ms": 211,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 16649.9,
+     "to": 17790.9,
+     "idleDelta": 0,
+     "busyDelta": 9422
+    }
+   }
+  ]
+ },
+ "trainThreat": {
+  "summary": {
+   "duration": 34.998,
+   "samples": 2073,
+   "fps": 59.204,
+   "intervals": [
+    16.7,
+    16.9,
+    33.3,
+    49.9
+   ],
+   "over25": 28,
+   "over50": 0,
+   "atLeast100": 0,
+   "measuredDraws": 2073,
+   "submits": [
+    1.2,
+    2.6,
+    4.9,
+    23.9
+   ],
+   "gpu": [
+    9.988,
+    13.539,
+    17.871,
+    24.673
+   ],
+   "callbackIntervals": [
+    16.7,
+    20.3,
+    27.8,
+    48.2
+   ],
+   "callbackAtLeast100": 0,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 0,
+   "verifiedNative": true
+  },
+  "delays": []
+ },
+ "trainZoom": {
+  "summary": {
+   "duration": 45.009,
+   "samples": 2643,
+   "fps": 58.699,
+   "intervals": [
+    16.7,
+    17.2,
+    33.3,
+    116.4
+   ],
+   "over25": 49,
+   "over50": 2,
+   "atLeast100": 1,
+   "measuredDraws": 2643,
+   "submits": [
+    1.2,
+    3.7,
+    7.1,
+    20.4
+   ],
+   "gpu": [
+    9.899,
+    13.202,
+    18.128,
+    32.83
+   ],
+   "callbackIntervals": [
+    16.7,
+    21.8,
+    30.3,
+    115.7
+   ],
+   "callbackAtLeast100": 1,
+   "disjoint": 0,
+   "unresolved": 0,
+   "longTasks": 1,
+   "verifiedNative": true
+  },
+  "delays": [
+   {
+    "frame": 1221,
+    "at": 20.989,
+    "ms": 66.9,
+    "before": {
+     "submit": 0.8,
+     "calls": 29,
+     "triangles": 50716,
+     "zoom": 3.596,
+     "scale": 1,
+     "gpu": 4.703,
+     "age": 3.1,
+     "timerGap": 10.2,
+     "begin": 26476.8,
+     "input": 0.1
+    },
+    "after": {
+     "submit": 0.9,
+     "calls": 32,
+     "triangles": 74420,
+     "zoom": 3.514,
+     "scale": 1,
+     "gpu": 4.478,
+     "age": 12.3,
+     "timerGap": 17.8,
+     "begin": 26552.8,
+     "input": 0.2
+    },
+    "callbackInterval": 76.1,
+    "tasks": [],
+    "browserFrames": [
+     {
+      "start": 26481.30000001192,
+      "duration": 73.59999996423721,
+      "render": 26552.69999998808,
+      "layout": 26554.399999976158,
+      "block": 0,
+      "scripts": []
+     }
+    ],
+    "external": [
+     {
+      "start": 26365.1,
+      "end": 26520.1,
+      "ms": 155,
+      "counterOnSameTick": false
+     },
+     {
+      "start": 26520.1,
+      "end": 26567.1,
+      "ms": 47,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 26007.1,
+     "to": 27062.1,
+     "idleDelta": 0,
+     "busyDelta": 8501
+    }
+   },
+   {
+    "frame": 2232,
+    "at": 38.08,
+    "ms": 116.4,
+    "before": {
+     "submit": 2,
+     "calls": 347,
+     "triangles": 234117,
+     "zoom": 0.899,
+     "scale": 1,
+     "gpu": 8.664,
+     "age": 10.4,
+     "timerGap": 32.1,
+     "begin": 43524,
+     "input": 0.2
+    },
+    "after": {
+     "submit": 3.6,
+     "calls": 347,
+     "triangles": 234117,
+     "zoom": 0.848,
+     "scale": 1,
+     "gpu": 8.248,
+     "age": 9.7,
+     "timerGap": 141.4,
+     "begin": 43638.1,
+     "input": 81.1
+    },
+    "callbackInterval": 115.7,
+    "tasks": [
+     [
+      43523.9,
+      110
+     ]
+    ],
+    "browserFrames": [
+     {
+      "start": 43523.69999998808,
+      "duration": 87,
+      "render": 43523.89999997616,
+      "layout": 43607.30000001192,
+      "block": 36.8,
+      "scripts": [
+       [
+        "FrameRequestCallback",
+        "",
+        43526,
+        81.19999998807907,
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "external": [
+     {
+      "start": 43475.1,
+      "end": 43691.1,
+      "ms": 216,
+      "counterOnSameTick": false
+     }
+    ],
+    "counters": {
+     "from": 43274.1,
+     "to": 43786.1,
+     "idleDelta": 0,
+     "busyDelta": 4110
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "regular": {
+  "lock": {
+   "i": 7,
+   "j": 2,
+   "power": 8,
+   "glance": true
+  },
+  "fired": {
+   "type": "fire",
+   "id": 3,
+   "from": [
+    9,
+    6
+   ],
+   "target": [
+    7,
+    2
+   ],
+   "hits": [
+    {
+     "id": 0,
+     "hit": 8,
+     "hp": 4,
+     "i": 7,
+     "j": 2
+    },
+    {
+     "id": 1,
+     "hit": 3,
+     "hp": 7,
+     "i": 8,
+     "j": 3
+    }
+   ],
+   "heavy": true,
+   "siege": true,
+   "arc": true
+  },
+  "miss": {
+   "type": "fire",
+   "id": 3,
+   "from": [
+    9,
+    6
+   ],
+   "target": [
+    7,
+    2
+   ],
+   "hits": [],
+   "heavy": true,
+   "siege": true,
+   "arc": true
+  },
+  "stopped": true,
+  "reloadGap": true,
+  "saveRoundTrip": true
+ },
+ "veteran": {
+  "lock": {
+   "i": 8,
+   "j": 3,
+   "power": 9,
+   "glance": true
+  },
+  "fired": {
+   "type": "fire",
+   "id": 3,
+   "from": [
+    9,
+    6
+   ],
+   "target": [
+    8,
+    3
+   ],
+   "hits": [
+    {
+     "id": 0,
+     "hit": 4,
+     "hp": 6,
+     "i": 7,
+     "j": 2
+    },
+    {
+     "id": 1,
+     "hit": 9,
+     "hp": 0,
+     "i": 8,
+     "j": 3
+    }
+   ],
+   "heavy": true,
+   "siege": true,
+   "arc": true
+  },
+  "miss": {
+   "type": "fire",
+   "id": 3,
+   "from": [
+    9,
+    6
+   ],
+   "target": [
+    8,
+    3
+   ],
+   "hits": [],
+   "heavy": true,
+   "siege": true,
+   "arc": true
+  },
+  "stopped": true,
+  "reloadGap": true,
+  "saveRoundTrip": true
+ },
+ "placements": 756,
+ "positions": [
+  "7,5",
+  "10,4",
+  "10,2",
+  "9,6",
+  "7,1",
+  "7,3"
+ ]
+}

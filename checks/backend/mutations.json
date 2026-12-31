@@ -1,0 +1,68 @@
+[
+ {
+  "table": "sight",
+  "case": "original",
+  "columns": [
+   0,
+   1
+  ],
+  "shape": 0,
+  "correspondence": 0,
+  "reply": ""
+ },
+ {
+  "table": "sight",
+  "case": "swapped",
+  "columns": [
+   0,
+   1
+  ],
+  "shape": 0,
+  "correspondence": 1,
+  "reply": ""
+ },
+ {
+  "table": "pace",
+  "case": "original",
+  "columns": [
+   12,
+   48
+  ],
+  "shape": 0,
+  "correspondence": 0,
+  "reply": ""
+ },
+ {
+  "table": "pace",
+  "case": "swapped",
+  "columns": [
+   12,
+   48
+  ],
+  "shape": 0,
+  "correspondence": 1,
+  "reply": ""
+ },
+ {
+  "table": "view",
+  "case": "original",
+  "columns": [
+   0,
+   255
+  ],
+  "shape": 0,
+  "correspondence": 0,
+  "reply": ""
+ },
+ {
+  "table": "view",
+  "case": "swapped",
+  "columns": [
+   0,
+   255
+  ],
+  "shape": 0,
+  "correspondence": 1,
+  "reply": ""
+ }
+]

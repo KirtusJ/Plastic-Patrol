@@ -1,0 +1,130 @@
+[
+ {
+  "map": 0,
+  "veteran": false,
+  "tests": 4543,
+  "oldExposure": 1922,
+  "newExposure": 1650,
+  "oneMoveEscapes": 59,
+  "openCenters": 59,
+  "minExits": 2,
+  "normal": [
+   3,
+   5,
+   3,
+   5,
+   8,
+   5,
+   3,
+   5,
+   3
+  ],
+  "legacy": [
+   5,
+   5,
+   5,
+   5,
+   8,
+   5,
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "map": 0,
+  "veteran": true,
+  "tests": 4543,
+  "oldExposure": 2271,
+  "newExposure": 1999,
+  "oneMoveEscapes": 59,
+  "openCenters": 59,
+  "minExits": 2,
+  "normal": [
+   4,
+   6,
+   4,
+   6,
+   9,
+   6,
+   4,
+   6,
+   4
+  ],
+  "legacy": [
+   6,
+   6,
+   6,
+   6,
+   9,
+   6,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "map": 1,
+  "veteran": false,
+  "tests": 12901,
+  "oldExposure": 3086,
+  "newExposure": 2666,
+  "oneMoveEscapes": 97,
+  "openCenters": 97,
+  "minExits": 2,
+  "normal": [
+   3,
+   5,
+   3,
+   5,
+   8,
+   5,
+   3,
+   5,
+   3
+  ],
+  "legacy": [
+   5,
+   5,
+   5,
+   5,
+   8,
+   5,
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "map": 1,
+  "veteran": true,
+  "tests": 12901,
+  "oldExposure": 3645,
+  "newExposure": 3225,
+  "oneMoveEscapes": 97,
+  "openCenters": 97,
+  "minExits": 2,
+  "normal": [
+   4,
+   6,
+   4,
+   6,
+   9,
+   6,
+   4,
+   6,
+   4
+  ],
+  "legacy": [
+   6,
+   6,
+   6,
+   6,
+   9,
+   6,
+   6,
+   6,
+   6
+  ]
+ }
+]

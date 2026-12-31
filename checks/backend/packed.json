@@ -1,0 +1,26 @@
+[
+ {
+  "table": "sight",
+  "states": 2,
+  "cellsChecked": 512,
+  "sha256": "272e014ee5df45d974dfda36808453f0932653859cc0bc89d53496dadb6d29c1",
+  "emperor": 0,
+  "splendida": 0
+ },
+ {
+  "table": "pace",
+  "states": 8,
+  "cellsChecked": 2048,
+  "sha256": "2e9f801b2f4abfb314a302ea40b6c4b91e0ddefe0343c3d0be60758f9c1c43c6",
+  "emperor": 0,
+  "splendida": 0
+ },
+ {
+  "table": "view",
+  "states": 2,
+  "cellsChecked": 512,
+  "sha256": "fa73582ed5c03323141a31a4ae1e60a64f08a6965d61bf9eb14411bbb14d5c3c",
+  "emperor": 0,
+  "splendida": 0
+ }
+]

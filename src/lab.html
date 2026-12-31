@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Plastic Patrol • Frame test</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{background:#121c18;color:#f7eed2;margin:0;font:16px/1.48 Bahnschrift,"Segoe UI",sans-serif}
+main{width:min(1120px,92vw);margin:0 auto;padding:44px 0 38px}.kicker,small,legend,th,button,select{font:700 13px/1.3 "Cascadia Mono",Consolas,monospace;letter-spacing:.055em;text-transform:uppercase}.kicker{color:#ffcb4a;display:flex;gap:12px;align-items:center}.stripes{display:inline-block;background:repeating-linear-gradient(-55deg,#ffcb4a 0 6px,transparent 6px 10px);width:45px;height:14px}
+h1{font:clamp(42px,5vw,74px)/1 Stencil,Impact,sans-serif;letter-spacing:.01em;margin:14px 0 10px;text-transform:uppercase}header,.row,.tools{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}p{margin:0;color:#c4ccb7}button,select{border:1px solid #617062;background:#1b2b24;color:#f7eed2;padding:11px 14px;border-radius:4px;cursor:pointer}button:hover,select:hover{border-color:#ffcb4a}
+button.active,.cta{color:#17221a;background:#ffcb4a;border-color:#ffcb4a}.cta{padding:15px 19px;box-shadow:0 3px 0 #896426;font-size:15px}button.active:hover,.cta:hover{background:#ffda78}.tools{margin:28px 0 16px}.group{display:flex;gap:5px;flex-wrap:wrap}
+section{border-top:1px solid #435047;padding:22px 0}.chart{background:#17261f;border:1px solid #415045;padding:22px 24px 18px;border-radius:7px}h2{font-size:22px;font-weight:600;line-height:1.2;margin:0}small,th{color:#a5b299}small{font-size:12px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--tone);margin-right:8px}#graph{width:100%;height:232px;display:block;margin-top:8px}#note{min-height:23px;color:#bac9b6;font-size:14px}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{padding:12px 14px;border-bottom:1px solid #36463a}td:first-child,th:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}td{font-size:18px}td:nth-child(2){color:#ffdb78;font-size:22px;font-weight:600}.scroll{overflow-x:auto;margin:10px 0 23px}
+.foot{display:grid;grid-template-columns:1.35fr 1fr;gap:40px}.foot p{font-size:15px;margin-top:9px}.foot h2{color:#e3eacd}#message{margin:15px 0;padding:14px 16px;background:#253c2a;border-left:3px solid #ace481}
+#stage{position:fixed;inset:0;z-index:2;background:#132019}iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
+#meter{position:absolute;bottom:110px;right:16px;display:flex;gap:15px;align-items:center;padding:10px 14px;background:#16241cef;border:1px solid #627153;border-radius:5px;color:#ffdb78}code{font-size:12px;overflow-wrap:anywhere;color:#96a48f}details{margin:8px 0 16px}summary{color:#ffd570;cursor:pointer}
+@media(max-width:710px){main{padding-top:22px}.foot{display:block}.foot article+article{margin-top:23px}.chart{padding:15px}.group button,select{padding:9px 10px;font-size:12px}td{font-size:15px}td:nth-child(2){font-size:18px}th{font-size:11px}#graph{height:205px}}
+</style></head>
+<body><main>
+<div class="kicker"><i class="stripes"></i> Plastic Patrol &nbsp; / &nbsp; Technical field report 04</div>
+<header><div><h1>Native 1080p</h1><p>Night Mail &amp; Tape Creek &nbsp;·&nbsp; Chrome on Intel UHD Graphics &nbsp;·&nbsp; Offline</p></div>
+<div class="group"><select id="board" aria-label="Choose local test"><option value="1">Night Mail</option><option value="0">Tape Creek</option></select><select id="length" aria-label="Local test length"><option value="10">10 s</option><option value="45">45 s</option></select><button id="run" class="cta">▶ &nbsp; Run zoom test here</button></div></header>
+<div id="message" role="status" hidden></div>
+<div class="tools">
+<div class="group" id="modes"><button data-mode="zoom">Night Mail</button><button data-mode="creek">Tape Creek</button><button data-mode="sweep">Sweep</button><button data-mode="late">Big Red</button><button data-mode="plain">No queries</button><button data-mode="case">283 ms hitch</button></div><div class="group"><button id="csv">↓ CSV</button></div>
+</div>
+<div class="chart"><div class="row"><h2>Time between frames</h2><small>Lower is smoother &nbsp; / &nbsp; milliseconds</small></div>
+<canvas id="graph" role="img" aria-label="Frame intervals over time. Values also appear in the table."></canvas><div id="note"></div></div>
+<div class="scroll"><table><thead><tr><th>Build &amp; run</th><th>FPS</th><th>Median</th><th>95th</th><th>99th</th><th>Worst</th><th>&gt;25 ms</th><th>≥100 ms</th><th>Scale</th></tr></thead><tbody id="values"></tbody></table></div>
+<section class="foot"><article><h2 id="heading"></h2><p id="description"></p><p id="method"></p></article>
+<article><h2>Where the time went</h2><p>The desk fills much of the image. A dedicated shader moved its uniform lighting calculations out of the per-pixel loop. The median GPU time for the wide oak pass dropped from 5.49 to 1.42 ms in isolation.</p><p>Every new board draw uses the full canvas. New runs verify the actual 1920 × 1080 scene target. The 19-column railway is 73% longer than Tape Creek. Each map has a separate save. The runner opens a temporary board without accessing either one.</p></article></section>
+<details><summary>Measurement notes and local test</summary><p>These are intervals between browser animation callbacks. Chrome ran offline with hardware WebGL 2, a 1920 × 1080 viewport, pixel ratio 1 and muted sound. The two paired tests and Big Red include asynchronous GPU timers. The runs were consecutive on a shared host. Load varied. A 16.7 ms interval is one refresh at 60 Hz. This test cannot observe physical monitor presentation or input lag.</p>
+<p>The local button opens an isolated copy of the game. Keep the window visible and stationary for 2.2 seconds of warm-up plus the selected time. This test uses your actual window and the game’s drawing-buffer limits. It has no access to your saves. Results stay in memory until you export. The CSV includes GPU and browser heartbeat timing where recorded.</p><p>Game SHA-256<br><code>@@SHA@@</code></p></details>
+</main>
+<div id="stage" hidden><iframe id="player" sandbox="allow-scripts" title="Automatic local zoom test"></iframe><div id="meter"><b id="count">Preparing the desk…</b><button id="stop">Cancel</button></div></div>
+<script>
+'use strict';
+const D=@@SERIES@@;
+const $=id=>document.getElementById(id),c=$('graph'),g=c.getContext('2d');
+const colours=['#ec9370','#91db9b','#fbd263','#80c5df'];
+let view='zoom',own=null,rows=[],auto=0,active=false,axisMs=9000;
+let axisStart=0;
+const intervals=f=>f.slice(1).map((a,i)=>a[0]-f[i][0]);
+const summary=f=>{
+ const t=intervals(f).sort((a,b)=>a-b),q=k=>t[Math.floor(t.length*k)];
+ return {fps:1000*t.length/(f.at(-1)[0]-f[0][0]),p50:q(.5),p95:q(.95),p99:q(.99),worst:t.at(-1),over25:t.filter(d=>d>25).length,minScale:Math.min(...f.map(r=>r[5]))}
+};
+const scenes={
+ zoom:['Erratic zoom · 19 × 7','Two 45-second runs on the same build. 240 wheel events per second change force, direction and pointer position. Both maps use the full scene target.',['Tape Creek','creekZoom'],['Night Mail','trainZoom']],
+ creek:['Tape Creek · 11 × 7','Repeat the previous Native edition’s 45-second erratic wheel profile on the new game. Both include GPU timestamps.',['Native edition','nativeErratic'],['This edition','creekZoom']],
+ sweep:['Repeating sweep','120 wheel pulses per second reverse direction every 600 ms. Both runs use Tape Creek at full resolution.',['Native edition','nativeSweep'],['This edition','trainSweep']],
+ late:['Big Red aiming','35 seconds over the wider Night Mail board with a fixed bazooka target. Every camera event must leave the campaign state unchanged.',['Night Mail','trainThreat']],
+ plain:['Without GPU queries','Another 45 seconds of erratic zoom over the Night Mail start. Browser and external heartbeats remain active.',['Night Mail','trainPlain']],
+ case:['The four gaps','The old 45-second run used 81% scale on both axes. The four gaps cluster within 0.70 seconds. The 283.2 ms interval sits between draws of 205,920 triangles in 220 calls. The recording contains no per-frame GPU or host timing.',['Archive','historical']]
+};
+function refresh(){
+ const [heading,desc,...data]=scenes[view];rows=[];
+ for(const b of document.querySelectorAll('[data-mode]')){
+  b.classList.toggle('active',b.dataset.mode===view);b.setAttribute('aria-pressed',b.dataset.mode===view)
+ }
+ for(const [name,k] of data)rows.push({name,frames:D[k],stats:summary(D[k])});
+ if(rows.length===1&&view!=='case')rows[0].tone=1;
+ if(own&&view==='zoom')rows.push(own);
+ $('values').innerHTML=rows.map(({stats:s,name,frames:f,tone},i)=>'<tr><td><i class="dot" style="--tone:'+colours[tone??i]+'"></i>'+name+'</td><td>'+s.fps.toFixed(2)+'</td>'+[s.p50,s.p95,s.p99,s.worst].map(a=>'<td>'+a.toFixed(1)+'</td>').join('')+'<td>'+s.over25+' / '+(f.length-1)+'</td><td>'+intervals(f).filter(x=>x>=100).length+'</td><td>'+Math.round(100*s.minScale)+'%</td></tr>').join('');
+ $('heading').textContent=heading;$('description').textContent=desc;
+ const worst=rows.at(-1),dt=intervals(worst.frames);
+ const peaks=dt.map((x,i)=>[x,(worst.frames[i+1][0]-worst.frames[0][0])/1000]).sort((a,b)=>b[0]-a[0]).slice(0,4);
+ $('method').textContent=worst.name+'  ·  Longest gaps  '+peaks.map(([d,t])=>d.toFixed(1)+' ms at '+t.toFixed(2)+' s').join('   /   ');
+ draw()
+}
+function draw(){
+ const w=c.clientWidth,h=c.clientHeight,d=window.devicePixelRatio||1;
+ c.width=w*d;c.height=h*d;g.scale(d,d);
+ const top=12,bottom=h-28,l=46,r=w-10;
+ const close=view==='case';
+ const max=Math.max(90,...rows.map(v=>v.stats.worst*1.12)),sec=close?1.2:Math.max(9,...rows.map(v=>(v.frames.at(-1)[0]-v.frames[0][0])/1000));
+ axisStart=close?30.4:0;
+ axisMs=sec*1000;
+ const y=t=>bottom-(bottom-top)*t/max,x=t=>l+(r-l)*(t-axisStart)/sec;
+ g.font='12px Consolas, monospace';g.lineWidth=1;
+ g.textAlign='right';
+ let ticks=max>200?[0,16.7,100,200,300,400]:max>120?[0,16.7,50,100,150,200]:[0,16.7,33.3,50,75,100];
+ for(let a of ticks){
+  if(a>max||a===0&&max>200)continue;
+  g.fillStyle=a===16.7?'#f7cd66':'#b4c0ae';g.fillText(a,39,y(a)+4);g.strokeStyle=a===16.7?'#8e7136':'#374b3e';
+  g.setLineDash(a===16.7?[5,5]:[]);g.beginPath();g.moveTo(l,y(a));g.lineTo(r,y(a));g.stroke()
+ }
+ g.setLineDash([]);g.textAlign='center';g.fillStyle='#abbca9';
+ const step=close?(w<560?.3:.1):sec>55?w<560?20:10:sec>15?w<560?10:5:w<560?2:1;
+ for(let t=axisStart;t<axisStart+sec-.01;t+=step)g.fillText((close?t.toFixed(1):t)+'s',x(t)-2,h-6);
+ g.save();g.beginPath();g.rect(l,0,r-l,bottom);g.clip();
+ for(const [i,row] of rows.entries()){
+  g.strokeStyle=colours[row.tone??i];g.lineWidth=1.3;g.globalAlpha=.88;g.beginPath();
+  const marks=[];
+  row.frames.slice(1).forEach((a,j)=>{
+   const t=(a[0]-row.frames[0][0])/1000,d=a[0]-row.frames[j][0],px=x(t),py=y(d);
+   if(close){
+    if(px<l||px>r)return;
+    g.moveTo(px,bottom);g.lineTo(px,py);
+    if(d>=100)marks.push([px,py,d])
+   }else if(j)g.lineTo(px,py);else g.moveTo(px,py)
+  });g.stroke();
+  for(const [i,[px,py,d]] of marks.entries()){
+   g.fillStyle='#ffcd5e';g.beginPath();g.arc(px,py,3,0,Math.PI*2);g.fill();
+   g.fillStyle='#fff3cf';g.font='bold 12px Consolas, monospace';g.fillText(d.toFixed(1),px,py-10-(w<560&&i===1?16:0))
+  }
+ }
+ g.restore();g.globalAlpha=1; $('note').textContent=close?'30.4–31.6 s  ·  Bars mark interval endings. Table and CSV cover all 45 seconds.':'Dashed line · 60 FPS budget. Point at the trace to inspect individual frames.'
+}
+c.onpointermove=e=>{
+ let t=axisStart*1000+Math.max(0,Math.min(1,(e.offsetX-46)/(c.clientWidth-56)))*axisMs;
+ $('note').textContent=(t/1000).toFixed(2)+' s   ·   '+rows.map(({name,frames:f})=>{
+  let j=f.findIndex((a,i)=>i&&a[0]-f[0][0]>=t);
+  if(view==='case'&&j>1&&t-f[j-1][0]+f[0][0]<f[j][0]-f[0][0]-t)j--;
+  return name+'   '+(j<1?'—':(f[j][0]-f[j-1][0]).toFixed(1)+' ms')
+ }).join('   /   ')
+};
+$('modes').onclick=e=>{if(e.target.dataset.mode){view=e.target.dataset.mode;refresh()}};
+window.addEventListener('resize',draw);
+$('csv').onclick=()=>{
+ let data=['run,scene,elapsed_ms,interval_ms,cpu_submission_ms,draws,triangles,zoom,scale,gpu_ms,callback_age_ms,heartbeat_gap_ms'];
+ for(let {name,frames:f} of rows)for(let j=1;j<f.length;j++)data.push([name,view,(f[j][0]-f[0][0]).toFixed(3),(f[j][0]-f[j-1][0]).toFixed(3),...Array.from({length:8},(_,k)=>f[j][1+k])].join(','));
+ const a=document.createElement('a');a.download='Patrol-'+view+'.csv';
+ a.href=URL.createObjectURL(new Blob([data.join('\r\n')],{type:'text/csv'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+function finish(msg){
+ active=false;clearTimeout(auto);$('stage').hidden=true;$('player').removeAttribute('srcdoc');$('message').hidden=false;$('message').textContent=msg;$('run').focus()
+}
+$('stop').onclick=()=>finish('Test canceled. Recorded traces are unchanged.');
+window.addEventListener('keydown',e=>{if(active&&e.key==='Escape')$('stop').click()});
+document.addEventListener('visibilitychange',()=>{if(active&&document.hidden)finish('Test paused by the browser. Run again with this window visible.')});
+window.addEventListener('message',e=>{
+ if(!active||e.source!==$('player').contentWindow||e.data?.patrolLab!==1)return;
+ const m=e.data;
+ if(m.error){finish(m.error);return}
+ if(m.frames){
+  own={name:'Local '+($('board').value==='1'?'Mail ':'Creek ')+m.width+'×'+m.height,frames:m.frames,stats:summary(m.frames)};
+  finish('Your zoom test averaged '+own.stats.fps.toFixed(1)+' FPS at '+m.width+' × '+m.height+'. The 95th percentile was '+own.stats.p95.toFixed(1)+' ms. Export CSV to keep your run.');
+  view='zoom';refresh()
+ }else $('count').textContent='Zoom test   ·   '+Math.max(1,m.progress)+' s left'
+});
+$('run').onclick=()=>{
+ if(active)return;active=true;$('count').textContent='Preparing the desk…';$('stage').hidden=false;$('stop').focus();
+ auto=setTimeout(()=>finish('The test could not start or complete. Check WebGL 2 and hardware acceleration.'),75000);
+ const code=new TextDecoder().decode(Uint8Array.from(atob('@@GAME@@'),v=>v.charCodeAt(0)));
+ $('player').srcdoc=code.replace('</body>',()=>'<scr'+'ipt>window.testMap='+Number($('board').value)+';window.testDuration='+Number($('length').value)+';'+@@METER@@+'<'+ '/script></body>')
+};
+refresh()
+</script></body></html>

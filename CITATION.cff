@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this release when referring to the game or its performance measurements."
+title: "Plastic Patrol"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Justus"
+    given-names: "Kirtus"
+repository-code: "https://github.com/KirtusJ/Plastic-Patrol"
+url: "https://github.com/KirtusJ/Plastic-Patrol/releases/tag/v1.0.0"
+keywords:
+  - tabletop
+  - turn-based tactics
+  - toy soldiers
+  - WebGL
+  - WebAssembly
+  - Blender

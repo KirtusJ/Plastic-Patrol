@@ -1,0 +1,43 @@
+59 connected free spaces, 3422 ordered paths verified
+No orders → defeated in 9 turns
+{
+  hard: false,
+  bridge: 1,
+  variant: 0,
+  turn: 10,
+  stage: 5,
+  end: 'victory',
+  remaining: [ 12, 3 ],
+  history: [ [ 1, 1 ], [ 2, 2 ], [ 3, 8 ], [ 4, 9 ], [ 5, 10 ] ]
+}
+{
+  hard: false,
+  bridge: 5,
+  variant: 0,
+  turn: 10,
+  stage: 5,
+  end: 'victory',
+  remaining: [ 12, 3 ],
+  history: [ [ 1, 1 ], [ 2, 2 ], [ 3, 8 ], [ 4, 9 ], [ 5, 10 ] ]
+}
+{
+  hard: true,
+  bridge: 1,
+  variant: 0,
+  turn: 12,
+  stage: 2,
+  end: 'defeat',
+  remaining: [],
+  history: [ [ 1, 1 ], [ 2, 2 ] ]
+}
+{
+  hard: true,
+  bridge: 5,
+  variant: 0,
+  turn: 8,
+  stage: 5,
+  end: 'victory',
+  remaining: [ 3 ],
+  history: [ [ 1, 1 ], [ 2, 2 ], [ 3, 6 ], [ 4, 7 ], [ 5, 8 ] ]
+}
+Scripted wins 11 / 20

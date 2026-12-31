@@ -1,0 +1,753 @@
+{
+ "route": [
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 4,
+   "special": true
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 5,
+   "special": true
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 4,
+   "j": 1
+  },
+  {
+   "id": 0,
+   "type": "fire",
+   "target": 6,
+   "special": true
+  },
+  {
+   "id": 2,
+   "type": "move",
+   "i": 5,
+   "j": 5
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 2,
+   "j": 5
+  },
+  {
+   "id": 2,
+   "type": "move",
+   "i": 8,
+   "j": 4
+  },
+  {
+   "id": 1,
+   "type": "move",
+   "i": 2,
+   "j": 1
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 2,
+   "type": "aid"
+  },
+  {
+   "id": 2,
+   "type": "move",
+   "i": 9,
+   "j": 5
+  },
+  {
+   "id": 0,
+   "type": "fire",
+   "target": 6,
+   "special": false
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 6,
+   "j": 0
+  },
+  {
+   "id": 1,
+   "type": "move",
+   "i": 5,
+   "j": 1
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 11,
+   "special": false
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 4,
+   "j": 4
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 4,
+   "j": 1
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 7,
+   "special": false
+  },
+  {
+   "id": 2,
+   "type": "fire",
+   "target": 7,
+   "special": false
+  },
+  {
+   "id": 1,
+   "type": "move",
+   "i": 8,
+   "j": 1
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 7,
+   "j": 1
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 7,
+   "special": false
+  },
+  {
+   "id": 2,
+   "type": "move",
+   "i": 10,
+   "j": 2
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 8,
+   "special": true
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 9,
+   "special": true
+  },
+  {
+   "id": 1,
+   "type": "move",
+   "i": 10,
+   "j": 0
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 9,
+   "j": 0
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 8,
+   "j": 1
+  },
+  {
+   "id": 0,
+   "type": "fire",
+   "target": 13,
+   "special": true
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 12,
+   "special": false
+  },
+  {
+   "id": 1,
+   "type": "move",
+   "i": 13,
+   "j": 0
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 12,
+   "j": 0
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 12,
+   "special": false
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 10,
+   "j": 0
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 12,
+   "j": 1
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 12,
+   "special": false
+  },
+  {
+   "id": 0,
+   "type": "fire",
+   "target": 12,
+   "special": false
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 12,
+   "special": false
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 15,
+   "j": 1
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 14,
+   "j": 1
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 12,
+   "special": true
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 10,
+   "special": true
+  },
+  {
+   "id": 0,
+   "type": "fire",
+   "target": 10,
+   "special": true
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 14,
+   "j": 4
+  },
+  {
+   "id": 1,
+   "type": "move",
+   "i": 14,
+   "j": 2
+  },
+  {
+   "id": 0,
+   "type": "move",
+   "i": 13,
+   "j": 2
+  },
+  {
+   "type": "end"
+  },
+  {
+   "id": 3,
+   "type": "fire",
+   "target": 13,
+   "special": false
+  },
+  {
+   "id": 0,
+   "type": "fire",
+   "target": 14,
+   "special": false
+  },
+  {
+   "id": 1,
+   "type": "fire",
+   "target": 14,
+   "special": false
+  },
+  {
+   "id": 3,
+   "type": "move",
+   "i": 17,
+   "j": 4
+  }
+ ],
+ "saved": {
+  "version": 3,
+  "map": 1,
+  "turn": 3,
+  "stage": 2,
+  "signal": -1,
+  "next": 14,
+  "units": [
+   {
+    "id": 0,
+    "kind": "captain",
+    "i": 6,
+    "j": 0,
+    "side": 0,
+    "hp": 12,
+    "max": 12,
+    "ap": 2,
+    "fired": false,
+    "ready": 4,
+    "awake": true,
+    "angle": 3.141592653589793
+   },
+   {
+    "id": 1,
+    "kind": "rifle",
+    "i": 5,
+    "j": 1,
+    "side": 0,
+    "hp": 10,
+    "max": 10,
+    "ap": 2,
+    "fired": false,
+    "ready": 4,
+    "awake": true,
+    "angle": 1.5707963267948966
+   },
+   {
+    "id": 2,
+    "kind": "radio",
+    "i": 9,
+    "j": 5,
+    "side": 0,
+    "hp": 2,
+    "max": 10,
+    "ap": 2,
+    "fired": false,
+    "ready": 5,
+    "awake": true,
+    "angle": 1.5707963267948966
+   },
+   {
+    "id": 3,
+    "kind": "rocket",
+    "i": 4,
+    "j": 1,
+    "side": 0,
+    "hp": 10,
+    "max": 10,
+    "ap": 2,
+    "fired": false,
+    "ready": 4,
+    "awake": true,
+    "angle": 3.141592653589793
+   },
+   {
+    "id": 4,
+    "kind": "sentry",
+    "i": 4,
+    "j": 0,
+    "side": 1,
+    "hp": 0,
+    "max": 4,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 5,
+    "kind": "tan",
+    "i": 5,
+    "j": 5,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.94
+   },
+   {
+    "id": 6,
+    "kind": "tan",
+    "i": 7,
+    "j": 1,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   },
+   {
+    "id": 7,
+    "kind": "heavy",
+    "i": 9,
+    "j": 4,
+    "side": 1,
+    "hp": 7,
+    "max": 7,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 8,
+    "kind": "sentry",
+    "i": 11,
+    "j": 6,
+    "side": 1,
+    "hp": 4,
+    "max": 4,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": -2.0344439357957027
+   },
+   {
+    "id": 9,
+    "kind": "tan",
+    "i": 11,
+    "j": 1,
+    "side": 1,
+    "hp": 5,
+    "max": 5,
+    "ap": 1,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   },
+   {
+    "id": 10,
+    "kind": "heavy",
+    "i": 16,
+    "j": 5,
+    "side": 1,
+    "hp": 7,
+    "max": 7,
+    "ap": 1,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   },
+   {
+    "id": 11,
+    "kind": "tan",
+    "i": 8,
+    "j": 1,
+    "side": 1,
+    "hp": 0,
+    "max": 5,
+    "ap": 1,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": 0
+   },
+   {
+    "id": 12,
+    "kind": "rook",
+    "i": 15,
+    "j": 0,
+    "side": 1,
+    "hp": 13,
+    "max": 13,
+    "ap": 2,
+    "fired": false,
+    "ready": 0,
+    "awake": true,
+    "angle": -0.8760580505981934,
+    "lock": {
+     "i": 9,
+     "j": 5,
+     "power": 8,
+     "glance": true
+    }
+   },
+   {
+    "id": 13,
+    "kind": "tan",
+    "i": 12,
+    "j": 5,
+    "side": 1,
+    "hp": 5,
+    "max": 5,
+    "ap": 0,
+    "fired": true,
+    "ready": 0,
+    "awake": true,
+    "angle": -1.5707963267948966
+   }
+  ],
+  "kits": [
+   [
+    6,
+    0
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    13,
+    6
+   ]
+  ],
+  "flags": 3,
+  "hold": 0,
+  "end": null,
+  "kills": 4,
+  "shots": 5,
+  "marches": 31,
+  "hard": false,
+  "misses": 0
+ },
+ "travel": {
+  "before": {
+   "version": 3,
+   "map": 1,
+   "turn": 1,
+   "stage": 0,
+   "signal": -1,
+   "next": 11,
+   "units": [
+    {
+     "id": 0,
+     "kind": "captain",
+     "i": 1,
+     "j": 1,
+     "side": 0,
+     "hp": 12,
+     "max": 12,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": 2.18
+    },
+    {
+     "id": 1,
+     "kind": "rifle",
+     "i": 0,
+     "j": 2,
+     "side": 0,
+     "hp": 10,
+     "max": 10,
+     "ap": 1,
+     "fired": true,
+     "ready": 4,
+     "awake": true,
+     "angle": 2.0344439357957027
+    },
+    {
+     "id": 2,
+     "kind": "radio",
+     "i": 1,
+     "j": 5,
+     "side": 0,
+     "hp": 10,
+     "max": 10,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": 2.18
+    },
+    {
+     "id": 3,
+     "kind": "rocket",
+     "i": 0,
+     "j": 4,
+     "side": 0,
+     "hp": 10,
+     "max": 10,
+     "ap": 1,
+     "fired": true,
+     "ready": 4,
+     "awake": true,
+     "angle": 1.373400766945016
+    },
+    {
+     "id": 4,
+     "kind": "sentry",
+     "i": 4,
+     "j": 0,
+     "side": 1,
+     "hp": 0,
+     "max": 4,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": -0.94
+    },
+    {
+     "id": 5,
+     "kind": "tan",
+     "i": 5,
+     "j": 5,
+     "side": 1,
+     "hp": 0,
+     "max": 5,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": true,
+     "angle": -0.94
+    },
+    {
+     "id": 6,
+     "kind": "tan",
+     "i": 7,
+     "j": 1,
+     "side": 1,
+     "hp": 5,
+     "max": 5,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    },
+    {
+     "id": 7,
+     "kind": "heavy",
+     "i": 9,
+     "j": 4,
+     "side": 1,
+     "hp": 7,
+     "max": 7,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    },
+    {
+     "id": 8,
+     "kind": "sentry",
+     "i": 11,
+     "j": 6,
+     "side": 1,
+     "hp": 4,
+     "max": 4,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    },
+    {
+     "id": 9,
+     "kind": "tan",
+     "i": 13,
+     "j": 1,
+     "side": 1,
+     "hp": 5,
+     "max": 5,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    },
+    {
+     "id": 10,
+     "kind": "heavy",
+     "i": 17,
+     "j": 5,
+     "side": 1,
+     "hp": 7,
+     "max": 7,
+     "ap": 2,
+     "fired": false,
+     "ready": 0,
+     "awake": false,
+     "angle": -0.94
+    }
+   ],
+   "kits": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     6
+    ]
+   ],
+   "flags": 0,
+   "hold": 0,
+   "end": null,
+   "kills": 2,
+   "shots": 2,
+   "marches": 0,
+   "hard": false,
+   "misses": 0
+  },
+  "cmd": {
+   "id": 0,
+   "type": "move",
+   "i": 4,
+   "j": 1
+  }
+ }
+}

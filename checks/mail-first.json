@@ -1,0 +1,671 @@
+{
+ "pairs": 9312,
+ "open": 97,
+ "hold": "defeat",
+ "outcomes": [
+  {
+   "variant": 0,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 56,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 1,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 55,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 1,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 2,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 57,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 3,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 57,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 4,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 57,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 5,
+   "hard": false,
+   "stage": 5,
+   "turn": 8,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 63,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "variant": 6,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 58,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 7,
+   "hard": false,
+   "stage": 5,
+   "turn": 8,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 62,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 1,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "variant": 8,
+   "hard": false,
+   "stage": 5,
+   "turn": 8,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 61,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "variant": 9,
+   "hard": false,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 57,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 0,
+   "hard": true,
+   "stage": 5,
+   "turn": 7,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 59,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 1,
+   "hard": true,
+   "stage": 5,
+   "turn": 10,
+   "end": "victory",
+   "remaining": 3,
+   "orders": 66,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 1,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     10
+    ]
+   ]
+  },
+  {
+   "variant": 2,
+   "hard": true,
+   "stage": 5,
+   "turn": 8,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 64,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "variant": 3,
+   "hard": true,
+   "stage": 5,
+   "turn": 9,
+   "end": "victory",
+   "remaining": 3,
+   "orders": 63,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     9
+    ]
+   ]
+  },
+  {
+   "variant": 4,
+   "hard": true,
+   "stage": 5,
+   "turn": 9,
+   "end": "victory",
+   "remaining": 3,
+   "orders": 62,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 2,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     9
+    ]
+   ]
+  },
+  {
+   "variant": 5,
+   "hard": true,
+   "stage": 5,
+   "turn": 9,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 71,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     9
+    ]
+   ]
+  },
+  {
+   "variant": 6,
+   "hard": true,
+   "stage": 5,
+   "turn": 8,
+   "end": "victory",
+   "remaining": 4,
+   "orders": 65,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "variant": 7,
+   "hard": true,
+   "stage": 4,
+   "turn": 11,
+   "end": "defeat",
+   "remaining": 0,
+   "orders": 66,
+   "trains": 3,
+   "locks": 2,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ]
+   ]
+  },
+  {
+   "variant": 8,
+   "hard": true,
+   "stage": 5,
+   "turn": 8,
+   "end": "victory",
+   "remaining": 3,
+   "orders": 56,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 2,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "variant": 9,
+   "hard": true,
+   "stage": 5,
+   "turn": 9,
+   "end": "victory",
+   "remaining": 3,
+   "orders": 65,
+   "trains": 3,
+   "locks": 3,
+   "salvos": 2,
+   "blocked": 0,
+   "history": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     9
+    ]
+   ]
+  }
+ ]
+}

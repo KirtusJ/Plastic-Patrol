@@ -1,0 +1,154 @@
+{
+  "functions": [
+    {
+      "name": "separation",
+      "in": [
+        [
+          "ax",
+          "u32"
+        ],
+        [
+          "ay",
+          "u32"
+        ],
+        [
+          "bx",
+          "u32"
+        ],
+        [
+          "by",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "front",
+      "in": [
+        [
+          "seeds",
+          "u64"
+        ],
+        [
+          "carry",
+          "u64"
+        ],
+        [
+          "open",
+          "u64"
+        ]
+      ],
+      "out": "u64"
+    },
+    {
+      "name": "refusals",
+      "in": [
+        [
+          "x",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "impact",
+      "in": [
+        [
+          "power",
+          "u32"
+        ],
+        [
+          "flags",
+          "u32"
+        ],
+        [
+          "special",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "wounds",
+      "in": [
+        [
+          "health",
+          "u32"
+        ],
+        [
+          "points",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "aid",
+      "in": [
+        [
+          "health",
+          "u32"
+        ],
+        [
+          "ceiling",
+          "u32"
+        ],
+        [
+          "amount",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "shell",
+      "in": [
+        [
+          "distance",
+          "u32"
+        ],
+        [
+          "strength",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "threat",
+      "in": [
+        [
+          "current",
+          "u32"
+        ],
+        [
+          "power",
+          "u32"
+        ],
+        [
+          "onBook",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    },
+    {
+      "name": "spend",
+      "in": [
+        [
+          "ap",
+          "u32"
+        ],
+        [
+          "used",
+          "u32"
+        ],
+        [
+          "attack",
+          "u32"
+        ]
+      ],
+      "out": "u32"
+    }
+  ]
+}
